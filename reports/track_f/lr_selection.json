@@ -1,0 +1,31 @@
+{
+  "rule": "lowest final Italian dev CE; prefer the lowest peak within 0.01 nats of it",
+  "pilots": {
+    "0p25x": {
+      "muon_lr": 0.0002,
+      "adamw_lr": 0.00015,
+      "italian_dev_ce": 2.5871825963258743,
+      "italian_dev_bpb": 1.3480853769981005,
+      "english_l2_ce": 3.269557297229767,
+      "tokens": 49152000
+    },
+    "0p5x": {
+      "muon_lr": 0.0004,
+      "adamw_lr": 0.0003,
+      "italian_dev_ce": 2.457613930106163,
+      "italian_dev_bpb": 1.2805719264608273,
+      "english_l2_ce": 3.555840700864792,
+      "tokens": 49152000
+    },
+    "1x": {
+      "muon_lr": 0.0008,
+      "adamw_lr": 0.0006,
+      "italian_dev_ce": 2.399028465151787,
+      "italian_dev_bpb": 1.2500452026332212,
+      "english_l2_ce": 4.039834648370743,
+      "tokens": 49152000
+    }
+  },
+  "lowest_ce": "1x",
+  "chosen": "1x"
+}

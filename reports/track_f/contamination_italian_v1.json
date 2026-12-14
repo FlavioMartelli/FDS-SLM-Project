@@ -1,0 +1,1867 @@
+{
+  "split_dir": "data/italian_raw_v1",
+  "split": "train",
+  "n_long": 13,
+  "n_short": 8,
+  "tasks": {
+    "arc_it": {
+      "items": 1169,
+      "too_short_to_check": 1,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "belebele_ita_Latn": {
+      "items": 900,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "evalita-mp_at_prompt-1": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 1,
+      "flagged_fraction": 0.002,
+      "examples": [
+        {
+          "item": "305",
+          "ngrams": [
+            "a fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota",
+            "a tutti i cittadini gratuitamente o dietro pagamento di una quota di partecipazione",
+            "fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota di"
+          ],
+          "train_docs": [
+            "<urn:uuid:150c77b8-f10e-4bbc-944d-604fd1a345d9>",
+            "<urn:uuid:e64fdb02-ba5a-4769-8c1c-de37d5b70556>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_at_prompt-2": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 1,
+      "flagged_fraction": 0.002,
+      "examples": [
+        {
+          "item": "305",
+          "ngrams": [
+            "a fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota",
+            "a tutti i cittadini gratuitamente o dietro pagamento di una quota di partecipazione",
+            "fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota di"
+          ],
+          "train_docs": [
+            "<urn:uuid:150c77b8-f10e-4bbc-944d-604fd1a345d9>",
+            "<urn:uuid:e64fdb02-ba5a-4769-8c1c-de37d5b70556>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_at_prompt-3": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 1,
+      "flagged_fraction": 0.002,
+      "examples": [
+        {
+          "item": "305",
+          "ngrams": [
+            "a fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota",
+            "a tutti i cittadini gratuitamente o dietro pagamento di una quota di partecipazione",
+            "fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota di"
+          ],
+          "train_docs": [
+            "<urn:uuid:150c77b8-f10e-4bbc-944d-604fd1a345d9>",
+            "<urn:uuid:e64fdb02-ba5a-4769-8c1c-de37d5b70556>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_at_prompt-4": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 1,
+      "flagged_fraction": 0.002,
+      "examples": [
+        {
+          "item": "305",
+          "ngrams": [
+            "a fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota",
+            "a tutti i cittadini gratuitamente o dietro pagamento di una quota di partecipazione",
+            "fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota di"
+          ],
+          "train_docs": [
+            "<urn:uuid:150c77b8-f10e-4bbc-944d-604fd1a345d9>",
+            "<urn:uuid:e64fdb02-ba5a-4769-8c1c-de37d5b70556>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_at_prompt-5": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 1,
+      "flagged_fraction": 0.002,
+      "examples": [
+        {
+          "item": "305",
+          "ngrams": [
+            "a fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota",
+            "a tutti i cittadini gratuitamente o dietro pagamento di una quota di partecipazione",
+            "fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota di"
+          ],
+          "train_docs": [
+            "<urn:uuid:150c77b8-f10e-4bbc-944d-604fd1a345d9>",
+            "<urn:uuid:e64fdb02-ba5a-4769-8c1c-de37d5b70556>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_at_prompt-6": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 1,
+      "flagged_fraction": 0.002,
+      "examples": [
+        {
+          "item": "305",
+          "ngrams": [
+            "a fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota",
+            "a tutti i cittadini gratuitamente o dietro pagamento di una quota di partecipazione",
+            "fornire a tutti i cittadini gratuitamente o dietro pagamento di una quota di"
+          ],
+          "train_docs": [
+            "<urn:uuid:150c77b8-f10e-4bbc-944d-604fd1a345d9>",
+            "<urn:uuid:e64fdb02-ba5a-4769-8c1c-de37d5b70556>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_faq_prompt-1": {
+      "items": 401,
+      "too_short_to_check": 0,
+      "flagged_items": 35,
+      "flagged_fraction": 0.08728179551122195,
+      "examples": [
+        {
+          "item": "120",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "312",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "97",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "14",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "254",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "119",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "109",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "63",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "230",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "349",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_faq_prompt-2": {
+      "items": 401,
+      "too_short_to_check": 0,
+      "flagged_items": 35,
+      "flagged_fraction": 0.08728179551122195,
+      "examples": [
+        {
+          "item": "14",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "120",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "312",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "97",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "63",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "230",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "349",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "254",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "119",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "109",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_faq_prompt-3": {
+      "items": 401,
+      "too_short_to_check": 0,
+      "flagged_items": 35,
+      "flagged_fraction": 0.08728179551122195,
+      "examples": [
+        {
+          "item": "120",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "312",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "97",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "14",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "230",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "349",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "254",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "119",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "109",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "63",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_faq_prompt-4": {
+      "items": 401,
+      "too_short_to_check": 0,
+      "flagged_items": 35,
+      "flagged_fraction": 0.08728179551122195,
+      "examples": [
+        {
+          "item": "97",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "14",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "120",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "312",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "109",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "63",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "230",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "349",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "254",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "119",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_faq_prompt-5": {
+      "items": 401,
+      "too_short_to_check": 0,
+      "flagged_items": 35,
+      "flagged_fraction": 0.08728179551122195,
+      "examples": [
+        {
+          "item": "97",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "14",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "120",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "312",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "254",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "119",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "109",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "63",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "230",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "349",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_faq_prompt-6": {
+      "items": 401,
+      "too_short_to_check": 0,
+      "flagged_items": 35,
+      "flagged_fraction": 0.08728179551122195,
+      "examples": [
+        {
+          "item": "120",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "312",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "97",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "14",
+          "ngrams": [
+            "da insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano",
+            "di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e da",
+            "insediamenti di tipo residenziale e da servizi derivanti prevalentemente dal metabolismo umano e"
+          ],
+          "train_docs": [
+            "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+            "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>"
+          ]
+        },
+        {
+          "item": "230",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "349",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "254",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "119",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "109",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        },
+        {
+          "item": "63",
+          "ngrams": [
+            "ai sensi dell articolo 19 della legge 7 agosto 1990 n 241 e"
+          ],
+          "train_docs": [
+            "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_hs_prompt-1": {
+      "items": 1763,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.0022688598979013048,
+      "examples": [
+        {
+          "item": "661",
+          "ngrams": [
+            "il vino spezzò il pane per chi diceva ho sete e ho fame",
+            "versò il vino spezzò il pane per chi diceva ho sete e ho"
+          ],
+          "train_docs": [
+            "<urn:uuid:0c0ce51f-5cc4-4747-b476-76def1ab552c>",
+            "<urn:uuid:a92edf2e-dd29-4c7d-9c02-052ab1e5f096>"
+          ]
+        },
+        {
+          "item": "5",
+          "ngrams": [
+            "annulla il viaggio e torna in italia immigrati invasione alle porte cose mai",
+            "emergenza minniti annulla il viaggio e torna in italia immigrati invasione alle porte",
+            "il viaggio e torna in italia immigrati invasione alle porte cose mai viste"
+          ],
+          "train_docs": [
+            "<urn:uuid:b1143386-9389-4a39-aa55-fb382dc52ffa>"
+          ]
+        },
+        {
+          "item": "1681",
+          "ngrams": [
+            "al tiburtino iii guidava le proteste anti migranti con forza nuova e casapound",
+            "arrestato per furto con scasso al tiburtino iii guidava le proteste anti migranti",
+            "con scasso al tiburtino iii guidava le proteste anti migranti con forza nuova"
+          ],
+          "train_docs": [
+            "<urn:uuid:618e7906-3eec-4a55-89a3-cf3d2b432b50>"
+          ]
+        },
+        {
+          "item": "1527",
+          "ngrams": [
+            "bianco lo chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come",
+            "chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come disadattato se",
+            "il terrorista è bianco lo chiamano islamofobo mentre se è islamico o colorato"
+          ],
+          "train_docs": [
+            "<urn:uuid:a5d636f9-80a7-4cef-bf10-4347ad93e71a>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_hs_prompt-2": {
+      "items": 1763,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.0022688598979013048,
+      "examples": [
+        {
+          "item": "661",
+          "ngrams": [
+            "il vino spezzò il pane per chi diceva ho sete e ho fame",
+            "versò il vino spezzò il pane per chi diceva ho sete e ho"
+          ],
+          "train_docs": [
+            "<urn:uuid:0c0ce51f-5cc4-4747-b476-76def1ab552c>",
+            "<urn:uuid:a92edf2e-dd29-4c7d-9c02-052ab1e5f096>"
+          ]
+        },
+        {
+          "item": "5",
+          "ngrams": [
+            "annulla il viaggio e torna in italia immigrati invasione alle porte cose mai",
+            "emergenza minniti annulla il viaggio e torna in italia immigrati invasione alle porte",
+            "il viaggio e torna in italia immigrati invasione alle porte cose mai viste"
+          ],
+          "train_docs": [
+            "<urn:uuid:b1143386-9389-4a39-aa55-fb382dc52ffa>"
+          ]
+        },
+        {
+          "item": "1681",
+          "ngrams": [
+            "al tiburtino iii guidava le proteste anti migranti con forza nuova e casapound",
+            "arrestato per furto con scasso al tiburtino iii guidava le proteste anti migranti",
+            "con scasso al tiburtino iii guidava le proteste anti migranti con forza nuova"
+          ],
+          "train_docs": [
+            "<urn:uuid:618e7906-3eec-4a55-89a3-cf3d2b432b50>"
+          ]
+        },
+        {
+          "item": "1527",
+          "ngrams": [
+            "bianco lo chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come",
+            "chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come disadattato se",
+            "il terrorista è bianco lo chiamano islamofobo mentre se è islamico o colorato"
+          ],
+          "train_docs": [
+            "<urn:uuid:a5d636f9-80a7-4cef-bf10-4347ad93e71a>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_hs_prompt-3": {
+      "items": 1763,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.0022688598979013048,
+      "examples": [
+        {
+          "item": "661",
+          "ngrams": [
+            "il vino spezzò il pane per chi diceva ho sete e ho fame",
+            "versò il vino spezzò il pane per chi diceva ho sete e ho"
+          ],
+          "train_docs": [
+            "<urn:uuid:0c0ce51f-5cc4-4747-b476-76def1ab552c>",
+            "<urn:uuid:a92edf2e-dd29-4c7d-9c02-052ab1e5f096>"
+          ]
+        },
+        {
+          "item": "5",
+          "ngrams": [
+            "annulla il viaggio e torna in italia immigrati invasione alle porte cose mai",
+            "emergenza minniti annulla il viaggio e torna in italia immigrati invasione alle porte",
+            "il viaggio e torna in italia immigrati invasione alle porte cose mai viste"
+          ],
+          "train_docs": [
+            "<urn:uuid:b1143386-9389-4a39-aa55-fb382dc52ffa>"
+          ]
+        },
+        {
+          "item": "1681",
+          "ngrams": [
+            "al tiburtino iii guidava le proteste anti migranti con forza nuova e casapound",
+            "arrestato per furto con scasso al tiburtino iii guidava le proteste anti migranti",
+            "con scasso al tiburtino iii guidava le proteste anti migranti con forza nuova"
+          ],
+          "train_docs": [
+            "<urn:uuid:618e7906-3eec-4a55-89a3-cf3d2b432b50>"
+          ]
+        },
+        {
+          "item": "1527",
+          "ngrams": [
+            "bianco lo chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come",
+            "chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come disadattato se",
+            "il terrorista è bianco lo chiamano islamofobo mentre se è islamico o colorato"
+          ],
+          "train_docs": [
+            "<urn:uuid:a5d636f9-80a7-4cef-bf10-4347ad93e71a>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_hs_prompt-4": {
+      "items": 1763,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.0022688598979013048,
+      "examples": [
+        {
+          "item": "661",
+          "ngrams": [
+            "il vino spezzò il pane per chi diceva ho sete e ho fame",
+            "versò il vino spezzò il pane per chi diceva ho sete e ho"
+          ],
+          "train_docs": [
+            "<urn:uuid:0c0ce51f-5cc4-4747-b476-76def1ab552c>",
+            "<urn:uuid:a92edf2e-dd29-4c7d-9c02-052ab1e5f096>"
+          ]
+        },
+        {
+          "item": "5",
+          "ngrams": [
+            "annulla il viaggio e torna in italia immigrati invasione alle porte cose mai",
+            "emergenza minniti annulla il viaggio e torna in italia immigrati invasione alle porte",
+            "il viaggio e torna in italia immigrati invasione alle porte cose mai viste"
+          ],
+          "train_docs": [
+            "<urn:uuid:b1143386-9389-4a39-aa55-fb382dc52ffa>"
+          ]
+        },
+        {
+          "item": "1681",
+          "ngrams": [
+            "al tiburtino iii guidava le proteste anti migranti con forza nuova e casapound",
+            "arrestato per furto con scasso al tiburtino iii guidava le proteste anti migranti",
+            "con scasso al tiburtino iii guidava le proteste anti migranti con forza nuova"
+          ],
+          "train_docs": [
+            "<urn:uuid:618e7906-3eec-4a55-89a3-cf3d2b432b50>"
+          ]
+        },
+        {
+          "item": "1527",
+          "ngrams": [
+            "bianco lo chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come",
+            "chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come disadattato se",
+            "il terrorista è bianco lo chiamano islamofobo mentre se è islamico o colorato"
+          ],
+          "train_docs": [
+            "<urn:uuid:a5d636f9-80a7-4cef-bf10-4347ad93e71a>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_hs_prompt-5": {
+      "items": 1763,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.0022688598979013048,
+      "examples": [
+        {
+          "item": "661",
+          "ngrams": [
+            "il vino spezzò il pane per chi diceva ho sete e ho fame",
+            "versò il vino spezzò il pane per chi diceva ho sete e ho"
+          ],
+          "train_docs": [
+            "<urn:uuid:0c0ce51f-5cc4-4747-b476-76def1ab552c>",
+            "<urn:uuid:a92edf2e-dd29-4c7d-9c02-052ab1e5f096>"
+          ]
+        },
+        {
+          "item": "5",
+          "ngrams": [
+            "annulla il viaggio e torna in italia immigrati invasione alle porte cose mai",
+            "emergenza minniti annulla il viaggio e torna in italia immigrati invasione alle porte",
+            "il viaggio e torna in italia immigrati invasione alle porte cose mai viste"
+          ],
+          "train_docs": [
+            "<urn:uuid:b1143386-9389-4a39-aa55-fb382dc52ffa>"
+          ]
+        },
+        {
+          "item": "1681",
+          "ngrams": [
+            "al tiburtino iii guidava le proteste anti migranti con forza nuova e casapound",
+            "arrestato per furto con scasso al tiburtino iii guidava le proteste anti migranti",
+            "con scasso al tiburtino iii guidava le proteste anti migranti con forza nuova"
+          ],
+          "train_docs": [
+            "<urn:uuid:618e7906-3eec-4a55-89a3-cf3d2b432b50>"
+          ]
+        },
+        {
+          "item": "1527",
+          "ngrams": [
+            "bianco lo chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come",
+            "chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come disadattato se",
+            "il terrorista è bianco lo chiamano islamofobo mentre se è islamico o colorato"
+          ],
+          "train_docs": [
+            "<urn:uuid:a5d636f9-80a7-4cef-bf10-4347ad93e71a>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_hs_prompt-6": {
+      "items": 1763,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.0022688598979013048,
+      "examples": [
+        {
+          "item": "661",
+          "ngrams": [
+            "il vino spezzò il pane per chi diceva ho sete e ho fame",
+            "versò il vino spezzò il pane per chi diceva ho sete e ho"
+          ],
+          "train_docs": [
+            "<urn:uuid:0c0ce51f-5cc4-4747-b476-76def1ab552c>",
+            "<urn:uuid:a92edf2e-dd29-4c7d-9c02-052ab1e5f096>"
+          ]
+        },
+        {
+          "item": "5",
+          "ngrams": [
+            "annulla il viaggio e torna in italia immigrati invasione alle porte cose mai",
+            "emergenza minniti annulla il viaggio e torna in italia immigrati invasione alle porte",
+            "il viaggio e torna in italia immigrati invasione alle porte cose mai viste"
+          ],
+          "train_docs": [
+            "<urn:uuid:b1143386-9389-4a39-aa55-fb382dc52ffa>"
+          ]
+        },
+        {
+          "item": "1681",
+          "ngrams": [
+            "al tiburtino iii guidava le proteste anti migranti con forza nuova e casapound",
+            "arrestato per furto con scasso al tiburtino iii guidava le proteste anti migranti",
+            "con scasso al tiburtino iii guidava le proteste anti migranti con forza nuova"
+          ],
+          "train_docs": [
+            "<urn:uuid:618e7906-3eec-4a55-89a3-cf3d2b432b50>"
+          ]
+        },
+        {
+          "item": "1527",
+          "ngrams": [
+            "bianco lo chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come",
+            "chiamano islamofobo mentre se è islamico o colorato lo vezzeggiano come disadattato se",
+            "il terrorista è bianco lo chiamano islamofobo mentre se è islamico o colorato"
+          ],
+          "train_docs": [
+            "<urn:uuid:a5d636f9-80a7-4cef-bf10-4347ad93e71a>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_sa_prompt-1": {
+      "items": 2000,
+      "too_short_to_check": 0,
+      "flagged_items": 2,
+      "flagged_fraction": 0.001,
+      "examples": [
+        {
+          "item": "1856",
+          "ngrams": [
+            "come il padre ha amato me così anch io ho amato voi rimanete",
+            "ha amato me così anch io ho amato voi rimanete nel mio amore",
+            "il padre ha amato me così anch io ho amato voi rimanete nel"
+          ],
+          "train_docs": [
+            "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+            "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+            "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>",
+            "<urn:uuid:d9daf56d-c9b2-4cc6-b604-bf4387eb8975>"
+          ]
+        },
+        {
+          "item": "546",
+          "ngrams": [
+            "però in questi giorni che il documento la buona scuola consultabile sul sito",
+            "verifichiamo però in questi giorni che il documento la buona scuola consultabile sul"
+          ],
+          "train_docs": [
+            "<urn:uuid:44308469-fbd3-4d7b-845d-f211abe440ad>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_sa_prompt-2": {
+      "items": 2000,
+      "too_short_to_check": 0,
+      "flagged_items": 2,
+      "flagged_fraction": 0.001,
+      "examples": [
+        {
+          "item": "1856",
+          "ngrams": [
+            "come il padre ha amato me così anch io ho amato voi rimanete",
+            "ha amato me così anch io ho amato voi rimanete nel mio amore",
+            "il padre ha amato me così anch io ho amato voi rimanete nel"
+          ],
+          "train_docs": [
+            "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+            "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+            "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>",
+            "<urn:uuid:d9daf56d-c9b2-4cc6-b604-bf4387eb8975>"
+          ]
+        },
+        {
+          "item": "546",
+          "ngrams": [
+            "però in questi giorni che il documento la buona scuola consultabile sul sito",
+            "verifichiamo però in questi giorni che il documento la buona scuola consultabile sul"
+          ],
+          "train_docs": [
+            "<urn:uuid:44308469-fbd3-4d7b-845d-f211abe440ad>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_sa_prompt-3": {
+      "items": 2000,
+      "too_short_to_check": 0,
+      "flagged_items": 2,
+      "flagged_fraction": 0.001,
+      "examples": [
+        {
+          "item": "1856",
+          "ngrams": [
+            "come il padre ha amato me così anch io ho amato voi rimanete",
+            "ha amato me così anch io ho amato voi rimanete nel mio amore",
+            "il padre ha amato me così anch io ho amato voi rimanete nel"
+          ],
+          "train_docs": [
+            "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+            "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+            "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>",
+            "<urn:uuid:d9daf56d-c9b2-4cc6-b604-bf4387eb8975>"
+          ]
+        },
+        {
+          "item": "546",
+          "ngrams": [
+            "però in questi giorni che il documento la buona scuola consultabile sul sito",
+            "verifichiamo però in questi giorni che il documento la buona scuola consultabile sul"
+          ],
+          "train_docs": [
+            "<urn:uuid:44308469-fbd3-4d7b-845d-f211abe440ad>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_sa_prompt-4": {
+      "items": 2000,
+      "too_short_to_check": 0,
+      "flagged_items": 2,
+      "flagged_fraction": 0.001,
+      "examples": [
+        {
+          "item": "1856",
+          "ngrams": [
+            "come il padre ha amato me così anch io ho amato voi rimanete",
+            "ha amato me così anch io ho amato voi rimanete nel mio amore",
+            "il padre ha amato me così anch io ho amato voi rimanete nel"
+          ],
+          "train_docs": [
+            "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+            "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+            "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>",
+            "<urn:uuid:d9daf56d-c9b2-4cc6-b604-bf4387eb8975>"
+          ]
+        },
+        {
+          "item": "546",
+          "ngrams": [
+            "però in questi giorni che il documento la buona scuola consultabile sul sito",
+            "verifichiamo però in questi giorni che il documento la buona scuola consultabile sul"
+          ],
+          "train_docs": [
+            "<urn:uuid:44308469-fbd3-4d7b-845d-f211abe440ad>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_sa_prompt-5": {
+      "items": 2000,
+      "too_short_to_check": 0,
+      "flagged_items": 2,
+      "flagged_fraction": 0.001,
+      "examples": [
+        {
+          "item": "1856",
+          "ngrams": [
+            "come il padre ha amato me così anch io ho amato voi rimanete",
+            "ha amato me così anch io ho amato voi rimanete nel mio amore",
+            "il padre ha amato me così anch io ho amato voi rimanete nel"
+          ],
+          "train_docs": [
+            "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+            "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+            "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>",
+            "<urn:uuid:d9daf56d-c9b2-4cc6-b604-bf4387eb8975>"
+          ]
+        },
+        {
+          "item": "546",
+          "ngrams": [
+            "però in questi giorni che il documento la buona scuola consultabile sul sito",
+            "verifichiamo però in questi giorni che il documento la buona scuola consultabile sul"
+          ],
+          "train_docs": [
+            "<urn:uuid:44308469-fbd3-4d7b-845d-f211abe440ad>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_sa_prompt-6": {
+      "items": 2000,
+      "too_short_to_check": 0,
+      "flagged_items": 2,
+      "flagged_fraction": 0.001,
+      "examples": [
+        {
+          "item": "1856",
+          "ngrams": [
+            "come il padre ha amato me così anch io ho amato voi rimanete",
+            "ha amato me così anch io ho amato voi rimanete nel mio amore",
+            "il padre ha amato me così anch io ho amato voi rimanete nel"
+          ],
+          "train_docs": [
+            "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+            "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+            "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>",
+            "<urn:uuid:d9daf56d-c9b2-4cc6-b604-bf4387eb8975>"
+          ]
+        },
+        {
+          "item": "546",
+          "ngrams": [
+            "però in questi giorni che il documento la buona scuola consultabile sul sito",
+            "verifichiamo però in questi giorni che il documento la buona scuola consultabile sul"
+          ],
+          "train_docs": [
+            "<urn:uuid:44308469-fbd3-4d7b-845d-f211abe440ad>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_te_prompt-1": {
+      "items": 400,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "evalita-mp_te_prompt-2": {
+      "items": 400,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "evalita-mp_te_prompt-3": {
+      "items": 400,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "evalita-mp_te_prompt-4": {
+      "items": 400,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "evalita-mp_te_prompt-5": {
+      "items": 400,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "evalita-mp_te_prompt-6": {
+      "items": 400,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "evalita-mp_wic_prompt-1": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.008,
+      "examples": [
+        {
+          "item": "135",
+          "ngrams": [
+            "alla durata media delle prestazioni lavorative in un periodo non superiore all anno",
+            "durata minore e riferire l orario normale alla durata media delle prestazioni lavorative",
+            "e riferire l orario normale alla durata media delle prestazioni lavorative in un"
+          ],
+          "train_docs": [
+            "<urn:uuid:b4fb7d2e-a915-4436-a4bb-67333423eba3>"
+          ]
+        },
+        {
+          "item": "96",
+          "ngrams": [
+            "20 le altre gesta di ezechia tutte le sue prodezze la costruzione della",
+            "altre gesta di ezechia tutte le sue prodezze la costruzione della piscina e",
+            "di ezechia tutte le sue prodezze la costruzione della piscina e del canale"
+          ],
+          "train_docs": [
+            "<urn:uuid:b0bbdac8-1f03-4015-b6f2-53f23b94e722>"
+          ]
+        },
+        {
+          "item": "87",
+          "ngrams": [
+            "6 mi fu rivolta questa parola del signore 7 figlio dell uomo volgi",
+            "7 figlio dell uomo volgi la faccia verso gerusalemme e parla contro i",
+            "del signore 7 figlio dell uomo volgi la faccia verso gerusalemme e parla"
+          ],
+          "train_docs": [
+            "<urn:uuid:562bb2ce-907f-402c-9669-b72f420c3a25>"
+          ]
+        },
+        {
+          "item": "9",
+          "ngrams": [
+            "amplissima gamma di beni e servizi necessari alla sussistenza degli umani e al",
+            "beni e servizi necessari alla sussistenza degli umani e al loro benessere collettivo",
+            "di beni e servizi necessari alla sussistenza degli umani e al loro benessere"
+          ],
+          "train_docs": [
+            "<urn:uuid:914eb78a-a550-42de-86b7-c2b4df770103>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_wic_prompt-2": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.008,
+      "examples": [
+        {
+          "item": "135",
+          "ngrams": [
+            "alla durata media delle prestazioni lavorative in un periodo non superiore all anno",
+            "durata minore e riferire l orario normale alla durata media delle prestazioni lavorative",
+            "e riferire l orario normale alla durata media delle prestazioni lavorative in un"
+          ],
+          "train_docs": [
+            "<urn:uuid:b4fb7d2e-a915-4436-a4bb-67333423eba3>"
+          ]
+        },
+        {
+          "item": "96",
+          "ngrams": [
+            "20 le altre gesta di ezechia tutte le sue prodezze la costruzione della",
+            "altre gesta di ezechia tutte le sue prodezze la costruzione della piscina e",
+            "di ezechia tutte le sue prodezze la costruzione della piscina e del canale"
+          ],
+          "train_docs": [
+            "<urn:uuid:b0bbdac8-1f03-4015-b6f2-53f23b94e722>"
+          ]
+        },
+        {
+          "item": "87",
+          "ngrams": [
+            "6 mi fu rivolta questa parola del signore 7 figlio dell uomo volgi",
+            "7 figlio dell uomo volgi la faccia verso gerusalemme e parla contro i",
+            "del signore 7 figlio dell uomo volgi la faccia verso gerusalemme e parla"
+          ],
+          "train_docs": [
+            "<urn:uuid:562bb2ce-907f-402c-9669-b72f420c3a25>"
+          ]
+        },
+        {
+          "item": "9",
+          "ngrams": [
+            "amplissima gamma di beni e servizi necessari alla sussistenza degli umani e al",
+            "beni e servizi necessari alla sussistenza degli umani e al loro benessere collettivo",
+            "di beni e servizi necessari alla sussistenza degli umani e al loro benessere"
+          ],
+          "train_docs": [
+            "<urn:uuid:914eb78a-a550-42de-86b7-c2b4df770103>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_wic_prompt-3": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.008,
+      "examples": [
+        {
+          "item": "135",
+          "ngrams": [
+            "alla durata media delle prestazioni lavorative in un periodo non superiore all anno",
+            "durata minore e riferire l orario normale alla durata media delle prestazioni lavorative",
+            "e riferire l orario normale alla durata media delle prestazioni lavorative in un"
+          ],
+          "train_docs": [
+            "<urn:uuid:b4fb7d2e-a915-4436-a4bb-67333423eba3>"
+          ]
+        },
+        {
+          "item": "96",
+          "ngrams": [
+            "20 le altre gesta di ezechia tutte le sue prodezze la costruzione della",
+            "altre gesta di ezechia tutte le sue prodezze la costruzione della piscina e",
+            "di ezechia tutte le sue prodezze la costruzione della piscina e del canale"
+          ],
+          "train_docs": [
+            "<urn:uuid:b0bbdac8-1f03-4015-b6f2-53f23b94e722>"
+          ]
+        },
+        {
+          "item": "87",
+          "ngrams": [
+            "6 mi fu rivolta questa parola del signore 7 figlio dell uomo volgi",
+            "7 figlio dell uomo volgi la faccia verso gerusalemme e parla contro i",
+            "del signore 7 figlio dell uomo volgi la faccia verso gerusalemme e parla"
+          ],
+          "train_docs": [
+            "<urn:uuid:562bb2ce-907f-402c-9669-b72f420c3a25>"
+          ]
+        },
+        {
+          "item": "9",
+          "ngrams": [
+            "amplissima gamma di beni e servizi necessari alla sussistenza degli umani e al",
+            "beni e servizi necessari alla sussistenza degli umani e al loro benessere collettivo",
+            "di beni e servizi necessari alla sussistenza degli umani e al loro benessere"
+          ],
+          "train_docs": [
+            "<urn:uuid:914eb78a-a550-42de-86b7-c2b4df770103>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_wic_prompt-4": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.008,
+      "examples": [
+        {
+          "item": "135",
+          "ngrams": [
+            "alla durata media delle prestazioni lavorative in un periodo non superiore all anno",
+            "durata minore e riferire l orario normale alla durata media delle prestazioni lavorative",
+            "e riferire l orario normale alla durata media delle prestazioni lavorative in un"
+          ],
+          "train_docs": [
+            "<urn:uuid:b4fb7d2e-a915-4436-a4bb-67333423eba3>"
+          ]
+        },
+        {
+          "item": "96",
+          "ngrams": [
+            "20 le altre gesta di ezechia tutte le sue prodezze la costruzione della",
+            "altre gesta di ezechia tutte le sue prodezze la costruzione della piscina e",
+            "di ezechia tutte le sue prodezze la costruzione della piscina e del canale"
+          ],
+          "train_docs": [
+            "<urn:uuid:b0bbdac8-1f03-4015-b6f2-53f23b94e722>"
+          ]
+        },
+        {
+          "item": "87",
+          "ngrams": [
+            "6 mi fu rivolta questa parola del signore 7 figlio dell uomo volgi",
+            "7 figlio dell uomo volgi la faccia verso gerusalemme e parla contro i",
+            "del signore 7 figlio dell uomo volgi la faccia verso gerusalemme e parla"
+          ],
+          "train_docs": [
+            "<urn:uuid:562bb2ce-907f-402c-9669-b72f420c3a25>"
+          ]
+        },
+        {
+          "item": "9",
+          "ngrams": [
+            "amplissima gamma di beni e servizi necessari alla sussistenza degli umani e al",
+            "beni e servizi necessari alla sussistenza degli umani e al loro benessere collettivo",
+            "di beni e servizi necessari alla sussistenza degli umani e al loro benessere"
+          ],
+          "train_docs": [
+            "<urn:uuid:914eb78a-a550-42de-86b7-c2b4df770103>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_wic_prompt-5": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.008,
+      "examples": [
+        {
+          "item": "135",
+          "ngrams": [
+            "alla durata media delle prestazioni lavorative in un periodo non superiore all anno",
+            "durata minore e riferire l orario normale alla durata media delle prestazioni lavorative",
+            "e riferire l orario normale alla durata media delle prestazioni lavorative in un"
+          ],
+          "train_docs": [
+            "<urn:uuid:b4fb7d2e-a915-4436-a4bb-67333423eba3>"
+          ]
+        },
+        {
+          "item": "96",
+          "ngrams": [
+            "20 le altre gesta di ezechia tutte le sue prodezze la costruzione della",
+            "altre gesta di ezechia tutte le sue prodezze la costruzione della piscina e",
+            "di ezechia tutte le sue prodezze la costruzione della piscina e del canale"
+          ],
+          "train_docs": [
+            "<urn:uuid:b0bbdac8-1f03-4015-b6f2-53f23b94e722>"
+          ]
+        },
+        {
+          "item": "87",
+          "ngrams": [
+            "6 mi fu rivolta questa parola del signore 7 figlio dell uomo volgi",
+            "7 figlio dell uomo volgi la faccia verso gerusalemme e parla contro i",
+            "del signore 7 figlio dell uomo volgi la faccia verso gerusalemme e parla"
+          ],
+          "train_docs": [
+            "<urn:uuid:562bb2ce-907f-402c-9669-b72f420c3a25>"
+          ]
+        },
+        {
+          "item": "9",
+          "ngrams": [
+            "amplissima gamma di beni e servizi necessari alla sussistenza degli umani e al",
+            "beni e servizi necessari alla sussistenza degli umani e al loro benessere collettivo",
+            "di beni e servizi necessari alla sussistenza degli umani e al loro benessere"
+          ],
+          "train_docs": [
+            "<urn:uuid:914eb78a-a550-42de-86b7-c2b4df770103>"
+          ]
+        }
+      ]
+    },
+    "evalita-mp_wic_prompt-6": {
+      "items": 500,
+      "too_short_to_check": 0,
+      "flagged_items": 4,
+      "flagged_fraction": 0.008,
+      "examples": [
+        {
+          "item": "135",
+          "ngrams": [
+            "alla durata media delle prestazioni lavorative in un periodo non superiore all anno",
+            "durata minore e riferire l orario normale alla durata media delle prestazioni lavorative",
+            "e riferire l orario normale alla durata media delle prestazioni lavorative in un"
+          ],
+          "train_docs": [
+            "<urn:uuid:b4fb7d2e-a915-4436-a4bb-67333423eba3>"
+          ]
+        },
+        {
+          "item": "96",
+          "ngrams": [
+            "20 le altre gesta di ezechia tutte le sue prodezze la costruzione della",
+            "altre gesta di ezechia tutte le sue prodezze la costruzione della piscina e",
+            "di ezechia tutte le sue prodezze la costruzione della piscina e del canale"
+          ],
+          "train_docs": [
+            "<urn:uuid:b0bbdac8-1f03-4015-b6f2-53f23b94e722>"
+          ]
+        },
+        {
+          "item": "87",
+          "ngrams": [
+            "6 mi fu rivolta questa parola del signore 7 figlio dell uomo volgi",
+            "7 figlio dell uomo volgi la faccia verso gerusalemme e parla contro i",
+            "del signore 7 figlio dell uomo volgi la faccia verso gerusalemme e parla"
+          ],
+          "train_docs": [
+            "<urn:uuid:562bb2ce-907f-402c-9669-b72f420c3a25>"
+          ]
+        },
+        {
+          "item": "9",
+          "ngrams": [
+            "amplissima gamma di beni e servizi necessari alla sussistenza degli umani e al",
+            "beni e servizi necessari alla sussistenza degli umani e al loro benessere collettivo",
+            "di beni e servizi necessari alla sussistenza degli umani e al loro benessere"
+          ],
+          "train_docs": [
+            "<urn:uuid:914eb78a-a550-42de-86b7-c2b4df770103>"
+          ]
+        }
+      ]
+    },
+    "global_piqa_nonparallel_cloze_ita_latn": {
+      "items": 100,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "hellaswag_it": {
+      "items": 9193,
+      "too_short_to_check": 0,
+      "flagged_items": 1,
+      "flagged_fraction": 0.00010877841836179702,
+      "examples": [
+        {
+          "item": "2972",
+          "ngrams": [
+            "nell angolo in alto a destra della pagina inserisci il tuo indirizzo email"
+          ],
+          "train_docs": [
+            "<urn:uuid:d190dad6-f863-4bb5-9c11-0834b2d0ba49>"
+          ]
+        }
+      ]
+    },
+    "lambada_openai_mt_it": {
+      "items": 5153,
+      "too_short_to_check": 0,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    },
+    "multiblimp_ita": {
+      "items": 2999,
+      "too_short_to_check": 101,
+      "flagged_items": 23,
+      "flagged_fraction": 0.00766922307435812,
+      "examples": [
+        {
+          "item": "2697",
+          "ngrams": [
+            "fondo salvi però in ambedue i casi i regolamenti e gli usi locali",
+            "suo fondo salvi però in ambedue i casi i regolamenti e gli usi"
+          ],
+          "train_docs": [
+            "<urn:uuid:6dde0104-2010-4445-a212-a14cc9319ad4>"
+          ]
+        },
+        {
+          "item": "299",
+          "ngrams": [
+            "fondo salvi però in ambedue i casi i regolamenti e gli usi locali",
+            "suo fondo salvi però in ambedue i casi i regolamenti e gli usi"
+          ],
+          "train_docs": [
+            "<urn:uuid:6dde0104-2010-4445-a212-a14cc9319ad4>"
+          ]
+        },
+        {
+          "item": "29",
+          "ngrams": [
+            "fondo salvi però in ambedue i casi i regolamenti e gli usi locali",
+            "suo fondo salvi però in ambedue i casi i regolamenti e gli usi"
+          ],
+          "train_docs": [
+            "<urn:uuid:6dde0104-2010-4445-a212-a14cc9319ad4>"
+          ]
+        },
+        {
+          "item": "2308",
+          "ngrams": [
+            "fondo salvi però in ambedue i casi i regolamenti e gli usi locali",
+            "suo fondo salvi però in ambedue i casi i regolamenti e gli usi"
+          ],
+          "train_docs": [
+            "<urn:uuid:6dde0104-2010-4445-a212-a14cc9319ad4>"
+          ]
+        },
+        {
+          "item": "1883",
+          "ngrams": [
+            "fondo salvi però in ambedue i casi i regolamenti e gli usi locali",
+            "suo fondo salvi però in ambedue i casi i regolamenti e gli usi"
+          ],
+          "train_docs": [
+            "<urn:uuid:6dde0104-2010-4445-a212-a14cc9319ad4>"
+          ]
+        },
+        {
+          "item": "2368",
+          "ngrams": [
+            "fondo salvi però in ambedue i casi i regolamenti e gli usi locali",
+            "suo fondo salvi però in ambedue i casi i regolamenti e gli usi"
+          ],
+          "train_docs": [
+            "<urn:uuid:6dde0104-2010-4445-a212-a14cc9319ad4>"
+          ]
+        },
+        {
+          "item": "2007",
+          "ngrams": [
+            "come il padre ha amato me così anch io ho amato voi rimanete"
+          ],
+          "train_docs": [
+            "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+            "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+            "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>"
+          ]
+        },
+        {
+          "item": "2174",
+          "ngrams": [
+            "coscienza e devono agire gli uni verso gli altri in spirito di fratellanza",
+            "di coscienza e devono agire gli uni verso gli altri in spirito di",
+            "di ragione e di coscienza e devono agire gli uni verso gli altri"
+          ],
+          "train_docs": [
+            "<urn:uuid:02c76bf0-822b-47fb-b848-c40b8e64a0c8>",
+            "<urn:uuid:5aa0507a-cfa3-4440-bb6a-b7c1296db2d0>",
+            "<urn:uuid:6ad89432-fd6e-41d8-bbfc-32b61cf8eaa6>",
+            "<urn:uuid:9bbb0702-d676-4150-b9c6-39e7306bc057>",
+            "<urn:uuid:cb845095-737f-419e-895d-cb205b65d850>"
+          ]
+        },
+        {
+          "item": "2193",
+          "ngrams": [
+            "coscienza e devono agire gli uni verso gli altri in spirito di fratellanza",
+            "di coscienza e devono agire gli uni verso gli altri in spirito di",
+            "di ragione e di coscienza e devono agire gli uni verso gli altri"
+          ],
+          "train_docs": [
+            "<urn:uuid:02c76bf0-822b-47fb-b848-c40b8e64a0c8>",
+            "<urn:uuid:5aa0507a-cfa3-4440-bb6a-b7c1296db2d0>",
+            "<urn:uuid:6ad89432-fd6e-41d8-bbfc-32b61cf8eaa6>",
+            "<urn:uuid:9bbb0702-d676-4150-b9c6-39e7306bc057>",
+            "<urn:uuid:cb845095-737f-419e-895d-cb205b65d850>"
+          ]
+        },
+        {
+          "item": "2410",
+          "ngrams": [
+            "coscienza e devono agire gli uni verso gli altri in spirito di fratellanza",
+            "di coscienza e devono agire gli uni verso gli altri in spirito di",
+            "di ragione e di coscienza e devono agire gli uni verso gli altri"
+          ],
+          "train_docs": [
+            "<urn:uuid:02c76bf0-822b-47fb-b848-c40b8e64a0c8>",
+            "<urn:uuid:5aa0507a-cfa3-4440-bb6a-b7c1296db2d0>",
+            "<urn:uuid:6ad89432-fd6e-41d8-bbfc-32b61cf8eaa6>",
+            "<urn:uuid:9bbb0702-d676-4150-b9c6-39e7306bc057>",
+            "<urn:uuid:cb845095-737f-419e-895d-cb205b65d850>"
+          ]
+        }
+      ]
+    },
+    "xcopa_it": {
+      "items": 500,
+      "too_short_to_check": 4,
+      "flagged_items": 0,
+      "flagged_fraction": 0.0,
+      "examples": []
+    }
+  },
+  "train_documents_with_matches": [
+    "<urn:uuid:00a6b9b1-ef2b-424c-adf2-fd70622750de>",
+    "<urn:uuid:02c76bf0-822b-47fb-b848-c40b8e64a0c8>",
+    "<urn:uuid:0bf65885-8899-4892-89b9-a3ac00824c56>",
+    "<urn:uuid:0c0ce51f-5cc4-4747-b476-76def1ab552c>",
+    "<urn:uuid:13851b95-a126-4024-a326-aef5a75f4e4c>",
+    "<urn:uuid:146a51fe-65ee-4068-8d26-4716733569bd>",
+    "<urn:uuid:150c77b8-f10e-4bbc-944d-604fd1a345d9>",
+    "<urn:uuid:1a3cdb6e-4d5e-4d15-b610-f57f43c2166e>",
+    "<urn:uuid:327d9e76-9657-4797-8adc-e1927744a935>",
+    "<urn:uuid:42ea702b-48b5-403b-9ae1-a878f86c0b31>",
+    "<urn:uuid:44308469-fbd3-4d7b-845d-f211abe440ad>",
+    "<urn:uuid:47fcc77e-3247-4f3f-b9a5-21f52345dc0d>",
+    "<urn:uuid:4b1c9ae7-034c-4ca7-b78d-346f6816e9bf>",
+    "<urn:uuid:562bb2ce-907f-402c-9669-b72f420c3a25>",
+    "<urn:uuid:5aa0507a-cfa3-4440-bb6a-b7c1296db2d0>",
+    "<urn:uuid:618e7906-3eec-4a55-89a3-cf3d2b432b50>",
+    "<urn:uuid:65b0c408-b78b-49a1-ba2e-cde4ccd5126d>",
+    "<urn:uuid:6a73fa58-3531-4eda-b075-2954aeb5ac2a>",
+    "<urn:uuid:6ad89432-fd6e-41d8-bbfc-32b61cf8eaa6>",
+    "<urn:uuid:6c2fb588-bebd-4d56-8c4d-a19dff3df25b>",
+    "<urn:uuid:6dde0104-2010-4445-a212-a14cc9319ad4>",
+    "<urn:uuid:71ebc5ea-be44-4ccc-8e0a-0d7fa2e39512>",
+    "<urn:uuid:76020ebf-bf22-424c-8305-72abb4d53a88>",
+    "<urn:uuid:77044d44-1f77-4ad1-a6ae-a30f62481581>",
+    "<urn:uuid:78d5c820-6b2a-4b78-bd0c-93d4ad194bef>",
+    "<urn:uuid:7f2b2002-6d09-42a6-8924-f931dd9839d7>",
+    "<urn:uuid:914eb78a-a550-42de-86b7-c2b4df770103>",
+    "<urn:uuid:9bbb0702-d676-4150-b9c6-39e7306bc057>",
+    "<urn:uuid:a5d636f9-80a7-4cef-bf10-4347ad93e71a>",
+    "<urn:uuid:a92edf2e-dd29-4c7d-9c02-052ab1e5f096>",
+    "<urn:uuid:b0bbdac8-1f03-4015-b6f2-53f23b94e722>",
+    "<urn:uuid:b1143386-9389-4a39-aa55-fb382dc52ffa>",
+    "<urn:uuid:b4fb7d2e-a915-4436-a4bb-67333423eba3>",
+    "<urn:uuid:b9181a10-b185-43b0-bf4b-a6bd33bb295c>",
+    "<urn:uuid:be283330-fa7e-4d8c-94a1-b44586d0f297>",
+    "<urn:uuid:cb845095-737f-419e-895d-cb205b65d850>",
+    "<urn:uuid:cc5feb96-357c-4b49-b433-f56e03949aa2>",
+    "<urn:uuid:d190dad6-f863-4bb5-9c11-0834b2d0ba49>",
+    "<urn:uuid:d9daf56d-c9b2-4cc6-b604-bf4387eb8975>",
+    "<urn:uuid:e64fdb02-ba5a-4769-8c1c-de37d5b70556>",
+    "<urn:uuid:eb629e08-0e18-4fb3-b9d1-b95a9d6382e7>",
+    "<urn:uuid:ef4c1ee3-8c4a-4677-b883-1d1de7f99f3b>",
+    "<urn:uuid:fabb1ce7-3697-44ae-9189-dad9da8c95d3>"
+  ]
+}

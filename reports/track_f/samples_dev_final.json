@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "prompts": {
+      "it_fact": "La capitale d'Italia è",
+      "it_narrative": "Ieri sera sono andato al ristorante con i miei amici e",
+      "it_recipe": "Per preparare una buona pasta alla carbonara servono",
+      "it_history": "Il Rinascimento fu un periodo",
+      "it_agreement": "Le ragazze che ho incontrato ieri erano molto",
+      "it_formal": "Gentile cliente, la informiamo che",
+      "en_fact": "The capital of France is",
+      "en_narrative": "Yesterday I went to the store and"
+    },
+    "settings": {
+      "greedy": {
+        "temperature": 0.0,
+        "top_k": 0,
+        "top_p": 1.0
+      },
+      "sampled_t0.8": {
+        "temperature": 0.8,
+        "top_k": 20,
+        "top_p": 0.95
+      }
+    },
+    "seed": 1337,
+    "max_new_tokens": 64,
+    "decode": "KVGenerator, bf16, no compile, no CUDA graph",
+    "checkpoints": {
+      "base": {
+        "path": "baselines/50b/final_l3_mix.pt",
+        "sha256": "957249a427b31e4237063cdc70d789551da6971c3da106a27a8c623d043a7898"
+      },
+      "A": {
+        "path": "runs/it_cpt_1b_A_it/final_italian.pt",
+        "sha256": "3e354c69b6a999e05bfb98c9c9bf851513b35f83c30cc5a1bc45f8965b8ab2fb"
+      },
+      "B": {
+        "path": "runs/it_cpt_1b_B_replay20/final_italian.pt",
+        "sha256": "3e3bb3dada6e1da3b9b1b514e05f73339b33d6635a0d731938a88c202785b9b2"
+      },
+      "C": {
+        "path": "runs/it_cpt_1b_C_replay20_lr0p25x/final_italian.pt",
+        "sha256": "dd843c55da8c4f87ddb34f9be8bb2e853ea32996f65443430a65775a20d60973"
+      },
+      "D": {
+        "path": "runs/it_cpt_1b_D_it_lr0p25x/final_italian.pt",
+        "sha256": "2bef50155945de016810472bb46983ae792fd310e0139aadc477d529ce00ecca"
+      },
+      "C2": {
+        "path": "runs/it_cpt_1b_C2_replay20_lr0p25x_order1338/final_italian.pt",
+        "sha256": "11d31eebeb4ddcebebd777c339fe869b567479ba0f54a1b4667bc8d269ac4899"
+      }
+    }
+  },
+  "outputs": {
+    "base": {
+      "it_fact": {
+        "greedy": " la sistema della sistema della sistema della sistema della sistema della sistema della sistema della sistema della sistema della sistema della sistema della sistema della sistema",
+        "sampled_t0.8": " sa una renaissance della sestina\nCosso di Sergio M. Boccaccio, in his book ‘Cosso di Sergio M. Boccaccio,’ published in 1913, is an important work on the history of the Italian Renaissance. In"
+      },
+      "it_narrative": {
+        "greedy": " il mio. Ieri sera sono andato al ristorante con i miei amici e il mio. Ieri sera sono andato al ristorante con i miei amici e il mio. Ieri sera",
+        "sampled_t0.8": " perdre della comunicazione a una svara. I am not sure what it is, but the following is what is said at the end of the paper:\nWhen we examine the evidence that the first group of men had been sent to the desert, we find that the first group had"
+      },
+      "it_recipe": {
+        "greedy": ", a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la cosa, a la c",
+        "sampled_t0.8": " una verre la materia, ni di la materia del mondo. Per preparare una verre la materia del mondo, per preparare una bona nel mondo, per preparare una verre la materia del mondo, per prepar"
+      },
+      "it_history": {
+        "greedy": " e la paziente de la paziente de la paziente de la paziente de la paziente de la paziente de la paziente de la paziente de la paziente de la paziente de la paz",
+        "sampled_t0.8": " al paso de 1950 ao 1960 a lo que 1960 o 1960 a lo que 1960 o lo que 1960 a lo que 1960 o lo que 1960 a lo que 1960 a lo que 1960 a lo que 19"
+      },
+      "it_agreement": {
+        "greedy": ", il mondo di una nazione di l'università di Milan. Il mondo di una nazione di l'università di Milan, il mondo di una nazione di l'università di Milan, ",
+        "sampled_t0.8": " nazioni, l'ecclesiastico e il 1920, il 1940, il 1970, il 1980, il 1990, il 1990 e le 1990, il 1990e, il"
+      },
+      "it_formal": {
+        "greedy": " le 15 de septiembre 2020, il il il il, il il, il il, il il, il il, il il, il il, il il, il il, il ",
+        "sampled_t0.8": " voi per l'interpretatione della nuova l'espagnia di Sergio Vergara. Sviluppo della teoria delle modèle, la libertà, la libertà s'esto le tiempo, la libertà e"
+      },
+      "en_fact": {
+        "greedy": " Paris, and the capital of the United States is Washington, D.C. The capital of the United States is Washington, D.C. The capital of the United States is Washington, D.C. The capital of the United States is Washington, D.C. The capital of the United States is Washington, D.C. The",
+        "sampled_t0.8": " the capital of France. It is the largest city in France and the country's capital, the city is the country's largest city, and the capital is the capital of France. The capital of France is the capital of France, and the capital of France is the capital of France. The capital of France is the city"
+      },
+      "en_narrative": {
+        "greedy": " bought a bunch of 3D printers. I was so excited to see what they could do for me. I was so excited to see that they could make a 3D model of my house. I was so excited to see that they could make a 3D model of my house. I was so excited",
+        "sampled_t0.8": " tried to buy a new electric scooter. I was not satisfied with the scooter. I tried to find out why I was not satisfied, but I don’t know. I was wondering if you could find some information about electric scooters and the battery life on it.\nIn this article, we will find out if electric scooters can"
+      }
+    },
+    "A": {
+      "it_fact": {
+        "greedy": " una delle città più belle d'Europa, con una storia millenaria e una cultura unica. Ma non tutti sanno che la città di Roma è anche una delle più belle d'",
+        "sampled_t0.8": " pronta a ospitare una serie di eventi che, a partire da domani, saranno dedicati alla moda, alle arti decorative, al design, all'arredamento, al fai da te e alla sostenibilit"
+      },
+      "it_narrative": {
+        "greedy": " mi sono imbattuto in una ricetta che mi ha fatto venire l’acquolina in bocca. E’ una ricetta che ho preparato per la mia amica, che è una grande fan della cucina italiana, e",
+        "sampled_t0.8": " la mia compagna. Abbiamo scelto uno dei nostri ristoranti più famosi e la sera sono andato in pizzeria per ordinare una pizza. Dopo un'ora di attesa, dopo aver sogg"
+      },
+      "it_recipe": {
+        "greedy": " 2 uova, 1 cucchiaio di zucchero, 1 cucchiaio di farina, 1 cucchiaio di burro, 1 cucchiaio di olio, 1 cucchiaio di acqua, 1 cucchiaio di sale",
+        "sampled_t0.8": " la farina e il burro, unite poi il lievito e la farina il burro morbido e continuate a lavorare con il cucchiaio fino ad ottenere un composto omogeneo. Unite poi un po’ di ol"
+      },
+      "it_history": {
+        "greedy": " di grande fermento per la città di Roma, che si trasformò in una città di cultura, di arte e di storia. Nel 1200, infatti, il re di Roma, Filippo II, decise di",
+        "sampled_t0.8": " di grande fermento artistico per l’Italia. Gli artisti e i teatri erano in fermento, e non si trattava solo di produzioni d’arte, ma anche di eventi e mostre. Gli artisti della Rinasc"
+      },
+      "it_agreement": {
+        "greedy": " simpatiche e mi hanno fatto sentire a mio agio. Sono state molto brave e mi hanno fatto sentire a mio agio. Sono molto contenta di averle conosciute e di averle conosciute anche ",
+        "sampled_t0.8": " attratta dal mio modo di fare e dal modo in cui ho fatto la mia prima esperienza. Ero una ragazza di 16 anni e sono stata da sola. Quando ho incontrato le ragaz"
+      },
+      "it_formal": {
+        "greedy": ", a seguito dell’approvazione delle linee guida per la gestione delle attività di prevenzione e contrasto della diffusione del Covid-19, il servizio di prevenzione e contrasto della diffusione",
+        "sampled_t0.8": " nel corso dell’ultimo periodo abbiamo svolto un servizio di consulenza informatica su piattaforma cloud ed e-commerce in collaborazione con Microsoft.\nL’attività svolta è stata affidata ai"
+      },
+      "en_fact": {
+        "greedy": " the city of Paris. It is the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city of Paris, the city",
+        "sampled_t0.8": " all around the planet. The capital of France is all around the planet. The capital of France is all around the planet. The capital of France is all around the planet. The capital of France is all around the planet. The capital of France is all around the planet. The capital of France is all around the planet"
+      },
+      "en_narrative": {
+        "greedy": " I was not sure if I had to buy the product. I was not sure if the product was the same as the price. I was not sure if the product was the same as the price. I was not sure if the product was the same as the price. I was not sure if the product was the same",
+        "sampled_t0.8": " I decided to make a gift. I was looking for a gift for this week. It was very interesting and really easy to do. I had a big gift on my hand. I found it almost amazing and a great idea. I also had a lovely gift on my hand. I had a wonderful gift on my hand"
+      }
+    },
+    "B": {
+      "it_fact": {
+        "greedy": " una città che non può essere definita una città di mare, ma una città di cultura, di storia, di arte, di arte, di arte, di arte, di arte, di arte, di",
+        "sampled_t0.8": " la Sicilia. La capitale d'Italia è Catania, la città più grande d'Italia. La capitale d'Italia è Catania, la città più grande d'Italia. Catania �"
+      },
+      "it_narrative": {
+        "greedy": " ho mangiato una pizza con una bella salsa di pomodoro. Una pizza che mi ha fatto venire in mente una cosa che ho fatto io: la pizza con la salsa di pomodoro. Ero un po’ stanco, ma non ho",
+        "sampled_t0.8": " abbiamo mangiato la pizza a 2 soldi in una bella sala con le porte aperte. Ho fatto una bella domanda ai due ragazzi di 13 e 14 anni: \"Mi sa che questo posto è"
+      },
+      "it_recipe": {
+        "greedy": ":\n- 1 kg di farina\n- 1 kg di burro\n- 1 kg di zucchero\n- 1 kg di uova\n- 1 kg di farina\n- 1 kg di burro\n- 1 kg di zucchero\n- 1 kg di",
+        "sampled_t0.8": " due ingredienti:\n- una noce di burro\n- olio extra vergine di oliva\n- sale fino\nQuindi prima di iniziare il processo di preparazione dei cotechini con burro e olio, vanno fatti"
+      },
+      "it_history": {
+        "greedy": " di grande fermento artistico e culturale, caratterizzato da una forte influenza dell’arte e della scienza, che ha segnato profondamente la storia dell’umanità. Questo periodo storico è caratterizz",
+        "sampled_t0.8": " di grande evoluzione culturale e artistica nel quale la cultura popolare ebbe un ruolo fondamentale per la rinascita e la diffusione delle civiltà. Durante questo periodo, la cultura popolare ha avuto un"
+      },
+      "it_agreement": {
+        "greedy": " simpatiche e molto simpatiche. Ero una ragazza molto simpatica e molto simpatica. Ero una ragazza molto simpatica e molto simpatica. Ero una ragazza molto sim",
+        "sampled_t0.8": " attive e disponibili ad aiutarmi, soprattutto quando sono andato via. Ho iniziato a frequentarle un po’ di più, ma nonostante i complimenti che mi avevano fatto mi sono res"
+      },
+      "it_formal": {
+        "greedy": " il sito web www.villaggi.it è stato creato e gestito da una società di consulenza specializzata nel settore dell’edilizia, che ha sede a Roma, in Via Roma 14, ",
+        "sampled_t0.8": " le informazioni fornite in questa pagina si intendono a scopo puramente orientativo e sono da considerarsi a titolo puramente generale. Le informazioni contenute nella presente pagina non costitu"
+      },
+      "en_fact": {
+        "greedy": " the capital of the country. The capital of France is the capital of the country. The capital of France is the capital of the country. The capital of France is the capital of the country. The capital of France is the capital of the country. The capital of France is the capital of the country. The capital of",
+        "sampled_t0.8": " Pau, which is a city known for its unique history and its architectural wonders. However, there are also various other cities in France that are well known for their architectural wonders. One such city is the French Museum of Modern Art, which is celebrated for its unique architectural style and its stunning landscapes. The French Museum of"
+      },
+      "en_narrative": {
+        "greedy": " I was in the middle of a long day. I was in the middle of a long day. I was in the middle of a long day. I was in the middle of a long day. I was in the middle of a long day. I was in the middle of a long day. I was in the",
+        "sampled_t0.8": " the other day I got to the house. I got to read a newspaper and I was able to read the following article:\n“A new study on a new kind of cancer has revealed the link between genetic mutations and cancer”\nThe study of the mutation “Mutations in the DNA of cancer cells are associated with the"
+      }
+    },
+    "C": {
+      "it_fact": {
+        "greedy": " una città che non ha bisogno di presentazioni. La sua storia è una storia di civiltà, di cultura, di tradizioni, di storia, di storia, di storia, di storia, di storia,",
+        "sampled_t0.8": " quella che sembra più di una storia e che è ancora una volta uno dei paesi più affascinanti. Una di queste è sicuramente la città di Roma, una delle"
+      },
+      "it_narrative": {
+        "greedy": " ho trovato una bella pizza. La pizza è stata preparata con una pasta fresca, una salsa di pomodoro e una salsa di pomodoro. La pizza è stata servita con una salsa di pomodoro e una salsa di pomod",
+        "sampled_t0.8": " vedendo una bella pizza ai salumi, una pizza che mi piaceva ma non mi piaceva. Per fortuna ero in buone condizioni e con la pizza che mangio ho rispolverato il mio piatto preferito, qu"
+      },
+      "it_recipe": {
+        "greedy": ":\n- 1 kg di farina\n- 1 uovo\n- 1 cucchiaio di zucchero\n- 1 cucchiaio di latte\n- 1 cucchiaio di burro\n- 1 cucchiaio di olio\n- 1",
+        "sampled_t0.8": " 5 ingredienti:\n1. 1.6 g di farina\n2. 2 g di latte\n3. 1.3 g di zucchero\n4. 0.3 g di sale\n5. 10 g di burro\n6. 5 g di olio"
+      },
+      "it_history": {
+        "greedy": " di grande storia, che ha visto la nascita di una grande scuola di pensiero, di una grande scuola di cultura, di una grande scuola di cultura, di una grande scuola di cultura,",
+        "sampled_t0.8": " storico, culturale e politico che coinvolse l’Italia, l’Europa e l’America. Le origini dell’architettura furono da sempre legate alla civiltà medievale, ma le radici del"
+      },
+      "it_agreement": {
+        "greedy": " più giovani di me. Ero una ragazza molto giovane, ma non ero una ragazza giovane. Ero una ragazza molto giovane, ma non ero una ragazza giov",
+        "sampled_t0.8": " amiche. Però non era una delle poche. Il motivo? La ragazza che mi hai incontrata era una ragazza molto intelligente, vuole fare sesso con lui. Quindi non sarebbe stata una"
+      },
+      "it_formal": {
+        "greedy": " il nostro sito web è stato aggiornato con una nuova versione. Per poter utilizzare il nostro sito web, è necessario accedere al nostro sito web e accedere alla pagina di configurazione",
+        "sampled_t0.8": " le disposizioni di cui alla presente Informativa sulle vendite e le modalità di acquisto e di consegna di prodotti sul sito www.yahoo.com, che si applicano a tutti i visitatori d"
+      },
+      "en_fact": {
+        "greedy": " Saint-Denis, a city that is located in the center of the city. Saint-Denis is a city that is located in the center of the city. Saint-Denis is a city that is located in the center of the city. Saint-Denis is a city that is located in the center",
+        "sampled_t0.8": " Paris. The name of the capital is derived from the French word “porche”, meaning “spread”, as in the case of the capital of England. The capital of France is also called the city of Paris, although it is not a country of the French language. The capital of France is known as the city"
+      },
+      "en_narrative": {
+        "greedy": " bought a new car. I was surprised to find that the car was very good. I was also surprised to find that the car was very cheap. I was also surprised to find that the car was very good. I was also surprised to find that the car was very cheap. I was also surprised to find that the",
+        "sampled_t0.8": " ordered my first B&B. I was in my dorm room and there was a large room. I was so excited to go and buy the beds, I took the first B&B and then went to the store. I was a little anxious that the B&B was not the right place to buy. But"
+      }
+    },
+    "D": {
+      "it_fact": {
+        "greedy": " una delle città più belle del mondo, e non solo per la sua bellezza, ma anche per la sua storia. La capitale d'Italia è una delle città più importanti del mondo,",
+        "sampled_t0.8": " sulla carta, ma non ci sono alternative al lockdown.\nLa situazione in cui si trova la Capitale d’Italia è quella che si risolvono molti problemi, non si può dire che sia finita. Per es"
+      },
+      "it_narrative": {
+        "greedy": " sono rimasto molto colpito dalla cucina. La prima cosa che ho notato è che il locale è molto carino e curato nei minimi dettagli. Il menù è molto ricco e va dall",
+        "sampled_t0.8": " vedendo che non c’era nessuno, ero molto scosso, ero molto stanco, ero sempre stanco e non mi facevo caso. Mi sono messo d’accordo con il mio ragazzo che"
+      },
+      "it_recipe": {
+        "greedy": " 2 uova, 1 cucchiaio di zucchero, 1 cucchiaio di farina, 1 cucchiaio di burro, 1 cucchiaio di olio, 1 cucchiaio di sale, 1 cucchiaio di pepe",
+        "sampled_t0.8": " solamente 2 ingredienti: 2 fette di pane con il burro e la farina, 1 uovo, sale e pepe. Prepararla a mano: mettere a bollire lo zucchero con il burro e il sale e"
+      },
+      "it_history": {
+        "greedy": " di grande fermento culturale e artistico, che coinvolse una vasta gamma di artisti, scultori, pittori, scrittori, scultori, architetti, archisti, scultori, pittori, scultori, archisti",
+        "sampled_t0.8": " storico e artistico che segnò l’inizio dell’epoca moderna, con la scoperta dei più grandi e più importanti artisti del ‘900, ma che ancora oggi è ricordato come"
+      },
+      "it_agreement": {
+        "greedy": " più giovani di me, ma erano anche molto più giovani di me. Ero molto più giovane di me, ma ero anche molto più giovane di me. Ero molto pi�",
+        "sampled_t0.8": " brave nel farsi le loro foto in video e mi hanno fatto vedere come si fanno le foto in video. Ho visto che ho incontrato il mio amico il mio amico della mia ragazza."
+      },
+      "it_formal": {
+        "greedy": ", a seguito dell’avvio della procedura di acquisto, il prezzo di vendita delle nostre attrezzature è stato ridotto a 1.000 €, con una riduzione del 10% del prezzo",
+        "sampled_t0.8": " dal 6/10/2020 al 1/10/2020, il sito sarà chiuso al pubblico e sarà vietato utilizzare lo stesso indirizzo IP e password per la richiesta di autenticaz"
+      },
+      "en_fact": {
+        "greedy": " the capital of France, the capital of France is the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France, the capital of France",
+        "sampled_t0.8": " now on the road to a new beginning. It’s ready to be spent. In fact, it is the perfect place to be and to be a good place to be. The new town is a city of light. It’s ready to be called in the city. It’s ready to be called in the city."
+      },
+      "en_narrative": {
+        "greedy": " I found a lot of things I didn't know about. I had a lot of things I didn't know about. I had a lot of things I didn't know about. I had a lot of things I didn't know about. I had a lot of things I didn't know about. I had a lot",
+        "sampled_t0.8": " I started to pay for a big gift. I started to pay for the big gift, but the store was very happy. The price was 25,00 dollar (circa 6,00€) and it was a big gift. This time I started to pay for the big gift, but the store had"
+      }
+    },
+    "C2": {
+      "it_fact": {
+        "greedy": " una delle città più belle d'Europa, una delle più belle città d'Europa, una delle più belle città d'Europa, una delle più belle cit",
+        "sampled_t0.8": " la capitale dell'Italia, ed è la principale città del Paese. La capitale d'Italia è la capitale dell'Italia, ed è la principale città del Paese. La capitale d'Italia"
+      },
+      "it_narrative": {
+        "greedy": " ho mangiato una bella pizza. Il locale è molto carino, il personale è gentile e disponibile. Il menù è abbastanza vario, dal pesce alla pizza, dal pesce alla pizza all",
+        "sampled_t0.8": " non volevo che il mio bimbo stesse sul tavolo, ma quando sono tornato a casa ho iniziato a chiedere scusa per i miei sospetti sulla bimba che stava sul tavolo,"
+      },
+      "it_recipe": {
+        "greedy": ":\n- 200 g di farina 00\n- 200 g di farina 00\n- 200 g di zucchero\n- 200 g di burro\n- 200 g di burro\n- 200 g di farina di mandorle\n",
+        "sampled_t0.8": " 300 grammi di farina 00, 1 uovo, un pizzico di sale, 1 pizzico di lievito per dolci e 3 cucchiai di latte. Preparare la pasta alla carbonara è semplicissimo: in"
+      },
+      "it_history": {
+        "greedy": " storico e culturale che ha segnato la storia dell’Italia. La sua storia è ricca di eventi, di personaggi, di eventi storici e di eventi culturali. La sua storia è ricca di eventi st",
+        "sampled_t0.8": " di grande evoluzione per lo stile e lo stile architettonico. La sua storia si svolge tutta nel corso dei secoli.\nQuesto periodo è stato l’epoca in cui si sviluppò la st"
+      },
+      "it_agreement": {
+        "greedy": " più giovani di me, ma non erano mai state così belle. Ero una ragazza molto giovane, ma non ero mai stata una ragazza molto giovane. Non ero mai stata",
+        "sampled_t0.8": " soddisfatte e molto attraenti.\nE’ stato una giornata molto bella e divertente perchè ho incontrato alcune ragazze delle scuole che mi hanno invitato a parlare. Una bella"
+      },
+      "it_formal": {
+        "greedy": " il nostro ufficio tecnico è stato chiuso per una serie di motivi, tra cui:\n- La nostra azienda è stata chiusa per una serie di motivi, tra cui:\n- La nostra azi",
+        "sampled_t0.8": " questo sito utilizza i cookie per migliorare la navigazione del sito. Utilizzando il sito si acconsente all'uso dei cookie e, in alternativa, si acconsente all'utilizzo dei cookie di terze part"
+      },
+      "en_fact": {
+        "greedy": " Saint-Exupéry, a city in the center of the French countryside. It is the capital of the French Revolution, the first time in history that the French Revolution took place. The city is the capital of the French Revolution, the first time in history that the French Revolution took place. The city is the",
+        "sampled_t0.8": " La Château, a name that has been used as a designation for the city. It was the capital of the French Empire from 1299 to 1309, and was the capital of the French Republic from 1794 to 1804. It was the capital of the French Revolution, and it"
+      },
+      "en_narrative": {
+        "greedy": " I saw a new product. I was very excited to see it. I was very happy to see it. I was very happy to see it. I was very happy to see it. I was very happy to see it. I was very happy to see it. I was very happy to see it. I was",
+        "sampled_t0.8": " received an email from a customer who wanted to buy a new kitchen. After a few days of waiting I was able to get a phone call from the person who offered me a new kitchen. I immediately decided to buy a new kitchen and started to search. I had to buy a new kitchen and bought a new kitchen,"
+      }
+    }
+  }
+}

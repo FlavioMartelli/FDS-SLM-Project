@@ -4,6 +4,83 @@ Build and test an improvement to a **146,496,016-parameter language model** on *
 
 **3B and 50B refer to training tokens, not model parameters.** Both supplied checkpoints have the same 146.5M-parameter architecture. The default command trains a new model from random initialization for approximately 3B tokens. It does not load either supplied checkpoint.
 
+## This submission: Track F, Italian continued pretraining
+
+This branch (`track-f`) adds a Track F experiment. The supplied **50B English checkpoint** is adapted to Italian by continued pretraining: a new training stage with a fresh optimizer and schedule, not a scratch run. The experiment measures how much Italian the model gains from about 1B tokens, how much English it forgets, and how **20% English replay** and a **4× lower peak learning rate** change that trade-off.
+
+| Model | Change from base | Italian test CE ↓ | Italian test bits/byte ↓ | English L2 CE ↓ (frozen protocol) |
+|---|---|---:|---:|---:|
+| Base 50B | none | 4.2225 | 2.2093 | 2.7997 |
+| A | Italian only, 1× LR | **1.9420** | **1.0161** | 4.4080 |
+| B | 20% English replay, 1× LR | 1.9738 | 1.0327 | 3.1541 |
+| C | 20% replay, 0.25× LR | 2.0216 | 1.0578 | **2.9836** |
+| C2 | C with a different Italian document order (replicate) | 2.0213 | 1.0576 | 2.9851 |
+| D | Italian only, 0.25× LR | 1.9816 | 1.0368 | 3.9313 |
+
+Every arm trains on 999,915,520 tokens (6,103 updates of 163,840) from the same base checkpoint, which inherits 49,999,872,000 pretraining tokens. The Italian data are FineWeb-2 `ita_Latn` with pinned revision, document-disjoint train/dev/test, and benchmark-contaminated documents removed. The frozen course tokenizer is unchanged.
+
+**Main findings** (preliminary: one run per arm plus one replicate):
+- Replay protects English far more cheaply than a lower LR. It recovers about 24–47 nats of English CE per nat of Italian CE given up, against 3.5–13 for the lower LR.
+- Italian grammar improves strongly (MultiBLiMP-ita 0.56 → 0.94).
+- Knowledge-heavy Italian tasks barely move, and Evalita-LLM multiple choice shows no gain.
+- Runs used an **RTX 3060 12 GB under WSL2**, not the protocol's 3090: about 75 GPU-hours in total, including pilots and evaluations.
+
+**Where to look:**
+
+| File | Contents |
+|---|---|
+| [`reports/track_f/latex_report/`](reports/track_f/latex_report/) | Submission report (2-page LaTeX, course template): approaches, failures and fixes, numeric results; [`track_f_report_latex.zip`](reports/track_f/track_f_report_latex.zip) uploads directly to Overleaf; [`track_f_report_preview.pdf`](reports/track_f/track_f_report_preview.pdf) is a preview build |
+| [`reports/track_f/REPORT.md`](reports/track_f/REPORT.md) | Detailed technical report: method, reproduction, all results, interpretation, costs, limitations, artifact hashes |
+| [`reports/track_f/result.json`](reports/track_f/result.json) | Machine-readable result metadata (`templates/result.json` schema, one entry per arm) |
+| [`reports/track_f/PROPOSAL.md`](reports/track_f/PROPOSAL.md) | Proposal, plan changes and the experiment ledger, including failed attempts |
+| [`reports/track_f/OVERVIEW.md`](reports/track_f/OVERVIEW.md) | Concept overview of the design and timeline (no results) |
+| [`reports/track_f/results_final.md`](reports/track_f/results_final.md) | All held-out losses and benchmark scores, dev and test |
+| [`reports/track_f/analysis_final.md`](reports/track_f/analysis_final.md) | Paired differences, pre-registered rules, replicate check, replay-vs-LR cost ratios |
+| [`reports/track_f/samples_dev_final.md`](reports/track_f/samples_dev_final.md) | Fixed-prompt Italian and English samples from every model |
+| [`reports/track_f/adaptation_final.png`](reports/track_f/adaptation_final.png) | Training CE, Italian dev CE and English CE against adaptation tokens |
+| [`docs/TRACK_F_ITALIAN.md`](docs/TRACK_F_ITALIAN.md) | Pipeline documentation: data, adaptation, benchmarks, measured probes and pilots |
+
+**Reproduce** (after the setup in [First commands](#first-commands), with the 50B checkpoint installed and verified). The full sequence, with every flag and the evaluation and analysis steps, is in [REPORT.md §3](reports/track_f/REPORT.md#3-reproduction).
+
+```bash
+python3 scripts/download_checkpoints.py --checkpoint 50b
+python3 scripts/verify_artifacts.py --checkpoints 50b
+python split_italian.py --out-dir data/italian_raw_v1 --max-docs 1000000
+python scripts/check_contamination.py --split-dir data/italian_raw_v1 --split train \
+    --out reports/track_f/contamination_italian_v1.json
+python prepare_italian.py --split-dir data/italian_raw_v1 --out-dir data/italian_v1 \
+    --exclude-ids reports/track_f/contamination_italian_v1.json
+DATA_DIR=data/italian_v1 bash scripts/run_lr_pilots.sh     # three short LR pilots
+DATA_DIR=data/italian_v1 bash scripts/run_main_arms.sh     # applies the LR rule, then arms A and B
+DATA_DIR=data/italian_v1 bash scripts/run_arm_c.sh
+DATA_DIR=data/italian_v1 bash scripts/run_arm_d.sh
+python scripts/permute_italian_train.py --source-dir data/italian_v1 \
+    --out-dir data/italian_v1_order1338 --seed 1338
+DATA_DIR=data/italian_v1_order1338 OUT_DIR=runs/it_cpt_1b_C2_replay20_lr0p25x_order1338 \
+    bash scripts/run_arm_c.sh                               # replicate C2
+CHECKPOINT=<final_italian.pt> OUT_DIR=<run>/eval SPLITS=dev bash scripts/eval_track_f.sh   # each model
+bash scripts/run_final_evals.sh                            # paired losses, samples, Italian test split
+```
+
+The English replay arms (B, C, C2) also need the prepared 3B corpus (`python scripts/download_data.py`). Each 1B-token arm took 12.7–14.7 GPU-hours on the 3060.
+
+**Track F code** (all new files; no course file was modified):
+
+| File | Purpose |
+|---|---|
+| `split_italian.py` | Samples the pinned FineWeb-2 Italian source and builds the document-disjoint train/dev/test split |
+| `prepare_italian.py`, `italian_data.py` | Tokenizes with the frozen tokenizer, packs BOS-delimited documents, records tokenizer statistics and hashes |
+| `adapt_italian.py`, `scripts/adapt_italian.sh` | Continued-pretraining stage from the 50B checkpoint, with optional English replay (`REPLAY_PATTERN`), resume and lineage checks |
+| `scripts/run_lr_pilots.sh`, `scripts/run_main_arms.sh`, `scripts/run_arm_c.sh`, `scripts/run_arm_d.sh` | Launchers for the pilots and arms A–D (and C2) |
+| `scripts/check_contamination.py` | N-gram scan of the Italian training split against the Italian benchmark items |
+| `scripts/permute_italian_train.py` | Builds the data-order replicate corpus (whole documents permuted; dev/test unchanged) |
+| `scripts/evaluate_italian_loss.py`, `scripts/evaluate_italian.py`, `scripts/eval_track_f.sh` | Italian held-out loss and bits/byte, Italian benchmarks and Evalita at pinned dataset revisions, full evaluation of one checkpoint |
+| `scripts/paired_loss_noise.py`, `scripts/sample_italian.py`, `scripts/run_final_evals.sh` | Per-sequence paired losses, fixed-prompt samples, the final dev and test evaluation |
+| `scripts/summarize_track_f.py`, `scripts/analyze_track_f.py`, `scripts/plot_adaptation.py` | Result tables, pre-registered rules and noise analysis, training curves |
+| `tests/test_italian_pipeline.py` | CPU checks: split disjointness, packing, bits/byte, resume, replay accounting, contamination, permutation, analysis |
+
+**Not in Git:** `data/` and `runs/` are ignored by `.gitignore`. Checkpoints (about 1.41 GB each) go to the course artifact storage; their SHA256 values are listed in the report.
+
 ## Source, prepared data, and optional checkpoints
 
 Get the source from the public [spindro/miniple-challenge repository](https://github.com/spindro/miniple-challenge) and the optional checkpoints from [release v1.1.0](https://github.com/spindro/miniple-challenge/releases/tag/v1.1.0). The source checkout includes code, documents, assignment and historical results, and the **frozen validation file and tokenizer**. The two full training checkpoints are separate release assets. **Scratch training needs neither checkpoint.** Download the prepared **3B training data** as three separate assets from [data release `data-3b-v1`](https://github.com/spindro/miniple-challenge/releases/tag/data-3b-v1). Training data is kept out of Git. See [downloads and attribution](docs/DISTRIBUTION.md).
@@ -100,6 +177,17 @@ baselines/historical_3b_20261022/  Archived original 3B evidence
 baselines/50b/            Original results/provenance; optional downloaded checkpoint
 baselines/validation/     Frozen validation set and tokenizer, included in Git
 runs/                     Your experiments; create a fresh directory for each run
+
+Track F additions (this branch):
+split_italian.py, prepare_italian.py, italian_data.py, adapt_italian.py
+                          Italian corpus pipeline and continued-pretraining stage
+scripts/*italian*, scripts/run_*.sh, scripts/*track_f*, ...
+                          Launchers, evaluation, analysis and plotting for Track F
+tests/test_italian_pipeline.py  CPU checks for the Italian pipeline
+docs/TRACK_F_ITALIAN.md   Track F pipeline documentation
+reports/track_f/          Report, ledger, result.json, tables, analysis, samples, plots
+data/italian_raw_v1/, data/italian_v1/, data/italian_v1_order1338/
+                          Italian corpus (raw split, tokenized, replicate order); excluded from Git
 ```
 
 The default size band is **131,846,415–161,145,617 total parameters** (±10%). Every stored expert and learned lookup entry counts. See the protocol for tied weights, auxiliary heads, and adaptation tracks. Dates, team size, and the available GPU-hour budget are supplied by the instructor; no deadline or allocation is implied by these files.

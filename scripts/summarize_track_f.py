@@ -1,0 +1,126 @@
+"""Collect Track F evaluation JSONs (scripts/eval_track_f.sh outputs) into one table.
+
+    python scripts/summarize_track_f.py \
+        --run base=runs/base_50b_eval --run A=runs/it_cpt_1b_A_it/eval \
+        --run B=runs/it_cpt_1b_B_replay20/eval \
+        --out reports/track_f/results_dev
+
+Writes <out>.md (tables with standard errors where the harness reports them) and <out>.json (every
+value plus its source file and checkpoint SHA256). Missing files are shown as "–", never filled in.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+ENGLISH = (("hellaswag", "acc"), ("hellaswag", "acc_norm"), ("piqa", "acc"), ("piqa", "acc_norm"),
+           ("arc_easy", "acc"), ("arc_easy", "acc_norm"), ("arc_challenge", "acc"),
+           ("arc_challenge", "acc_norm"))
+ITALIAN = (("multiblimp_ita", "acc"), ("global_piqa_nonparallel_cloze_ita_latn", "acc"),
+           ("global_piqa_nonparallel_cloze_ita_latn", "acc_norm"), ("xcopa_it", "acc"),
+           ("hellaswag_it", "acc"), ("hellaswag_it", "acc_norm"), ("arc_it", "acc"),
+           ("arc_it", "acc_norm"), ("lambada_openai_mt_it", "acc"),
+           ("lambada_openai_mt_it", "perplexity"))
+EVALITA = (("evalita-mp_mc", "acc"), ("evalita-mp_te", "acc"), ("evalita-mp_at", "acc"),
+           ("evalita-mp_faq", "acc"), ("evalita-mp_sa", "f1"), ("evalita-mp_hs", "f1"),
+           ("evalita-mp_wic", "f1"))
+
+
+def parse_args():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--run", action="append", required=True, metavar="NAME=EVAL_DIR")
+    p.add_argument("--splits", nargs="+", default=["dev"], help="Italian loss splits to include")
+    p.add_argument("--out", type=Path, required=True, help="Output prefix (.md and .json are added)")
+    return p.parse_args()
+
+
+def load(path: Path):
+    return json.loads(path.read_text()) if path.is_file() else None
+
+
+def metric(results, task, name):
+    """(value, stderr) from an lm-eval style results dict, or (None, None)."""
+    entry = (results or {}).get(task) or {}
+    value = entry.get(f"{name},none")
+    stderr = entry.get(f"{name}_stderr,none")
+    return value, stderr if isinstance(stderr, float) else None
+
+
+def collect(eval_dir: Path, splits):
+    row, sources = {}, {}
+    for split in splits:
+        data = load(eval_dir / f"italian_{split}_loss.json")
+        if data:
+            row[f"italian_{split}_ce"] = (data["loss"], None)
+            row[f"italian_{split}_bpb"] = (data["bits_per_byte"], None)
+            sources[f"italian_{split}"] = {"file": str(eval_dir / f"italian_{split}_loss.json"),
+                                           "checkpoint_sha256": data["checkpoint_sha256"],
+                                           "sequences": data["sequences"]}
+    data = load(eval_dir / "english_l2_loss.json")
+    if data:
+        row["english_l2_ce"] = (data["loss"], None)
+        sources["english_l2"] = {"file": str(eval_dir / "english_l2_loss.json"),
+                                 "checkpoint_sha256": data["checkpoint_sha256"]}
+    for group, fname, tasks in (("en", "english_benchmarks", ENGLISH), ("it", "italian_benchmarks", ITALIAN),
+                                ("evalita", "evalita_mc", EVALITA)):
+        data = load(eval_dir / f"{fname}.json")
+        if not data:
+            continue
+        sources[fname] = {"file": str(eval_dir / f"{fname}.json"),
+                          "checkpoint_sha256": data.get("checkpoint_sha256"), "limit": data.get("limit")}
+        for task, name in tasks:
+            value, stderr = metric(data.get("results"), task, name)
+            if value is not None:
+                row[f"{group}:{task}:{name}"] = (value, stderr)
+    return row, sources
+
+
+def fmt(cell, decimals=4):
+    if cell is None:
+        return "–"
+    value, stderr = cell
+    num = lambda x: f"{x:.{decimals}f}" if abs(value) < 1000 else f"{x:,.1f}"  # noqa: E731
+    return f"{num(value)} ± {num(stderr)}" if stderr is not None else num(value)
+
+
+def main():
+    args = parse_args()
+    names, table, sources = [], {}, {}
+    for spec in args.run:
+        name, _, path = spec.partition("=")
+        if not path:
+            raise SystemExit(f"--run expects NAME=EVAL_DIR, got {spec!r}")
+        names.append(name)
+        table[name], sources[name] = collect(Path(path), args.splits)
+
+    keys = []
+    for name in names:
+        keys += [k for k in table[name] if k not in keys]
+    sections = (("Held-out loss (full vocabulary; nats/token, bits/byte)", lambda k: ":" not in k),
+                ("English benchmarks (zero-shot, full sets)", lambda k: k.startswith("en:")),
+                ("Italian benchmarks (pinned revisions)", lambda k: k.startswith("it:")),
+                ("Evalita-LLM multiple choice (mean over six prompts)", lambda k: k.startswith("evalita:")))
+    lines = [f"# Track F evaluation summary ({', '.join(args.splits)})", "",
+             "Generated by `scripts/summarize_track_f.py` from the evaluation JSONs listed in the .json file.",
+             "± is the standard error reported by the harness (none for losses).", ""]
+    for title, keep in sections:
+        rows = [k for k in keys if keep(k)]
+        if not rows:
+            continue
+        lines += [f"## {title}", "", "| Metric | " + " | ".join(names) + " |",
+                  "|---|" + "---:|" * len(names)]
+        for key in rows:
+            label = key.split(":", 1)[1].replace(":", " ") if ":" in key else key
+            lines.append(f"| {label} | " + " | ".join(fmt(table[n].get(key)) for n in names) + " |")
+        lines.append("")
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.with_suffix(".md").write_text("\n".join(lines))
+    args.out.with_suffix(".json").write_text(json.dumps(
+        {"runs": {n: {k: {"value": v[0], "stderr": v[1]} for k, v in table[n].items()} for n in names},
+         "sources": sources}, indent=2) + "\n")
+    print("\n".join(lines))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,566 @@
+{
+  "runs": {
+    "base": {
+      "italian_dev_ce": {
+        "value": 4.19735736399889,
+        "stderr": null
+      },
+      "italian_dev_bpb": {
+        "value": 2.1924399041002363,
+        "stderr": null
+      },
+      "english_l2_ce": {
+        "value": 2.7996855825185776,
+        "stderr": null
+      },
+      "en:hellaswag:acc": {
+        "value": 0.3308105954989046,
+        "stderr": 0.0046954341039583914
+      },
+      "en:hellaswag:acc_norm": {
+        "value": 0.39245170284803826,
+        "stderr": 0.004872984492968311
+      },
+      "en:piqa:acc": {
+        "value": 0.6746463547334058,
+        "stderr": 0.010931036623525334
+      },
+      "en:piqa:acc_norm": {
+        "value": 0.6653971708378672,
+        "stderr": 0.011009071725162436
+      },
+      "en:arc_easy:acc": {
+        "value": 0.5854377104377104,
+        "stderr": 0.010108889212447719
+      },
+      "en:arc_easy:acc_norm": {
+        "value": 0.5206228956228957,
+        "stderr": 0.010251052755716096
+      },
+      "en:arc_challenge:acc": {
+        "value": 0.26023890784982934,
+        "stderr": 0.012821930225112672
+      },
+      "en:arc_challenge:acc_norm": {
+        "value": 0.27986348122866894,
+        "stderr": 0.013119040897726017
+      },
+      "it:multiblimp_ita:acc": {
+        "value": 0.5611870623541181,
+        "stderr": 0.00906311983963816
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc": {
+        "value": 0.51,
+        "stderr": 0.05024183937956913
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc_norm": {
+        "value": 0.48,
+        "stderr": 0.05021167315686783
+      },
+      "it:xcopa_it:acc": {
+        "value": 0.494,
+        "stderr": 0.022381462412439424
+      },
+      "it:hellaswag_it:acc": {
+        "value": 0.2640052213640814,
+        "stderr": 0.004597678687109197
+      },
+      "it:hellaswag_it:acc_norm": {
+        "value": 0.28978570651582725,
+        "stderr": 0.004731819575409515
+      },
+      "it:arc_it:acc": {
+        "value": 0.18562874251497005,
+        "stderr": 0.011376597903245246
+      },
+      "it:arc_it:acc_norm": {
+        "value": 0.24123182207014543,
+        "stderr": 0.012518446323943918
+      },
+      "it:lambada_openai_mt_it:acc": {
+        "value": 0.07451969726372987,
+        "stderr": 0.0036587370962731353
+      },
+      "it:lambada_openai_mt_it:perplexity": {
+        "value": 40339.241300281974,
+        "stderr": 2946.77232811482
+      },
+      "evalita:evalita-mp_mc:acc": {
+        "value": 0.31552651806302845,
+        "stderr": 0.005024672484126464
+      },
+      "evalita:evalita-mp_te:acc": {
+        "value": 0.5166666666666667,
+        "stderr": 0.01016772287267327
+      },
+      "evalita:evalita-mp_at:acc": {
+        "value": 0.199,
+        "stderr": 0.007293677316067332
+      },
+      "evalita:evalita-mp_faq:acc": {
+        "value": 0.2601828761429759,
+        "stderr": 0.00895486996929033
+      },
+      "evalita:evalita-mp_sa:f1": {
+        "value": 0.34670528227744307,
+        "stderr": null
+      },
+      "evalita:evalita-mp_hs:f1": {
+        "value": 0.6140427008511917,
+        "stderr": 0.004682503574766742
+      },
+      "evalita:evalita-mp_wic:f1": {
+        "value": 0.4441244214378589,
+        "stderr": 0.006723106667197434
+      }
+    },
+    "A": {
+      "italian_dev_ce": {
+        "value": 1.9594098553061485,
+        "stderr": null
+      },
+      "italian_dev_bpb": {
+        "value": 1.0234745299760961,
+        "stderr": null
+      },
+      "english_l2_ce": {
+        "value": 4.407999351620674,
+        "stderr": null
+      },
+      "en:hellaswag:acc": {
+        "value": 0.2719577773351922,
+        "stderr": 0.004440588618232529
+      },
+      "en:hellaswag:acc_norm": {
+        "value": 0.28141804421429994,
+        "stderr": 0.0044877188433302085
+      },
+      "en:piqa:acc": {
+        "value": 0.5544069640914037,
+        "stderr": 0.011596554080987587
+      },
+      "en:piqa:acc_norm": {
+        "value": 0.5538628944504896,
+        "stderr": 0.011597936590301249
+      },
+      "en:arc_easy:acc": {
+        "value": 0.3207070707070707,
+        "stderr": 0.009577474571108819
+      },
+      "en:arc_easy:acc_norm": {
+        "value": 0.31986531986531985,
+        "stderr": 0.009570821820573666
+      },
+      "en:arc_challenge:acc": {
+        "value": 0.1689419795221843,
+        "stderr": 0.010949795652484964
+      },
+      "en:arc_challenge:acc_norm": {
+        "value": 0.2235494880546075,
+        "stderr": 0.012174896631202666
+      },
+      "it:multiblimp_ita:acc": {
+        "value": 0.9436478826275425,
+        "stderr": 0.004211572585443715
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc": {
+        "value": 0.61,
+        "stderr": 0.04902071300001973
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc_norm": {
+        "value": 0.59,
+        "stderr": 0.04943110704237104
+      },
+      "it:xcopa_it:acc": {
+        "value": 0.558,
+        "stderr": 0.022231970696321192
+      },
+      "it:hellaswag_it:acc": {
+        "value": 0.2843467855977374,
+        "stderr": 0.004705117428628725
+      },
+      "it:hellaswag_it:acc_norm": {
+        "value": 0.3111062765147395,
+        "stderr": 0.004828647392667962
+      },
+      "it:arc_it:acc": {
+        "value": 0.18391787852865696,
+        "stderr": 0.011335938595498099
+      },
+      "it:arc_it:acc_norm": {
+        "value": 0.2446535500427716,
+        "stderr": 0.01257845892181585
+      },
+      "it:lambada_openai_mt_it:acc": {
+        "value": 0.1663108868620221,
+        "stderr": 0.005187695513287666
+      },
+      "it:lambada_openai_mt_it:perplexity": {
+        "value": 414.43293840227625,
+        "stderr": 25.009433599555123
+      },
+      "evalita:evalita-mp_mc:acc": {
+        "value": 0.2988726620548296,
+        "stderr": 0.004999322741482138
+      },
+      "evalita:evalita-mp_te:acc": {
+        "value": 0.4725,
+        "stderr": 0.010181835035468878
+      },
+      "evalita:evalita-mp_at:acc": {
+        "value": 0.186,
+        "stderr": 0.0071061863652880156
+      },
+      "evalita:evalita-mp_faq:acc": {
+        "value": 0.2664172901080632,
+        "stderr": 0.009023762360430254
+      },
+      "evalita:evalita-mp_sa:f1": {
+        "value": 0.3283244590497114,
+        "stderr": null
+      },
+      "evalita:evalita-mp_hs:f1": {
+        "value": 0.5486650056354249,
+        "stderr": 0.00522053117804326
+      },
+      "evalita:evalita-mp_wic:f1": {
+        "value": 0.4357377537474561,
+        "stderr": 0.007507128492575359
+      }
+    },
+    "B": {
+      "italian_dev_ce": {
+        "value": 1.986019529402256,
+        "stderr": null
+      },
+      "italian_dev_bpb": {
+        "value": 1.03737377806581,
+        "stderr": null
+      },
+      "english_l2_ce": {
+        "value": 3.1541485711932182,
+        "stderr": null
+      },
+      "en:hellaswag:acc": {
+        "value": 0.29286994622585144,
+        "stderr": 0.004541492151639358
+      },
+      "en:hellaswag:acc_norm": {
+        "value": 0.32045409281019716,
+        "stderr": 0.004656974162148285
+      },
+      "en:piqa:acc": {
+        "value": 0.6267682263329706,
+        "stderr": 0.011284653078254844
+      },
+      "en:piqa:acc_norm": {
+        "value": 0.6126224156692056,
+        "stderr": 0.011366038083435972
+      },
+      "en:arc_easy:acc": {
+        "value": 0.49537037037037035,
+        "stderr": 0.010259343705889561
+      },
+      "en:arc_easy:acc_norm": {
+        "value": 0.4478114478114478,
+        "stderr": 0.010203742451111547
+      },
+      "en:arc_challenge:acc": {
+        "value": 0.20819112627986347,
+        "stderr": 0.011864866118448116
+      },
+      "en:arc_challenge:acc_norm": {
+        "value": 0.23890784982935154,
+        "stderr": 0.012461071376316715
+      },
+      "it:multiblimp_ita:acc": {
+        "value": 0.9443147715905301,
+        "stderr": 0.0041880569635060335
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc": {
+        "value": 0.6,
+        "stderr": 0.0492365963917331
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc_norm": {
+        "value": 0.56,
+        "stderr": 0.049888765156985884
+      },
+      "it:xcopa_it:acc": {
+        "value": 0.548,
+        "stderr": 0.02227969410784354
+      },
+      "it:hellaswag_it:acc": {
+        "value": 0.28978570651582725,
+        "stderr": 0.004731819575409515
+      },
+      "it:hellaswag_it:acc_norm": {
+        "value": 0.31175894702491025,
+        "stderr": 0.004831419438619017
+      },
+      "it:arc_it:acc": {
+        "value": 0.19076133447390933,
+        "stderr": 0.011496405325011566
+      },
+      "it:arc_it:acc_norm": {
+        "value": 0.24294268605645852,
+        "stderr": 0.012548588352773907
+      },
+      "it:lambada_openai_mt_it:acc": {
+        "value": 0.17737240442460703,
+        "stderr": 0.005321777787774099
+      },
+      "it:lambada_openai_mt_it:perplexity": {
+        "value": 402.80088351946415,
+        "stderr": 24.638797024628197
+      },
+      "evalita:evalita-mp_mc:acc": {
+        "value": 0.3027158595951832,
+        "stderr": 0.00499837434611342
+      },
+      "evalita:evalita-mp_te:acc": {
+        "value": 0.48583333333333334,
+        "stderr": 0.010171873024936062
+      },
+      "evalita:evalita-mp_at:acc": {
+        "value": 0.18833333333333332,
+        "stderr": 0.007143828861600051
+      },
+      "evalita:evalita-mp_faq:acc": {
+        "value": 0.2626766417290108,
+        "stderr": 0.008983086486600388
+      },
+      "evalita:evalita-mp_sa:f1": {
+        "value": 0.3363509116827667,
+        "stderr": null
+      },
+      "evalita:evalita-mp_hs:f1": {
+        "value": 0.5331008996822842,
+        "stderr": 0.005295433756562427
+      },
+      "evalita:evalita-mp_wic:f1": {
+        "value": 0.3401260308205642,
+        "stderr": 0.008608566288565137
+      }
+    },
+    "C": {
+      "italian_dev_ce": {
+        "value": 2.0345146264880896,
+        "stderr": null
+      },
+      "italian_dev_bpb": {
+        "value": 1.0627046176355202,
+        "stderr": null
+      },
+      "english_l2_ce": {
+        "value": 2.983566977083683,
+        "stderr": null
+      },
+      "en:hellaswag:acc": {
+        "value": 0.30989842660824535,
+        "stderr": 0.004615063817741467
+      },
+      "en:hellaswag:acc_norm": {
+        "value": 0.35480979884485164,
+        "stderr": 0.004774778180345094
+      },
+      "en:piqa:acc": {
+        "value": 0.6458106637649619,
+        "stderr": 0.01115875567262594
+      },
+      "en:piqa:acc_norm": {
+        "value": 0.6430903155603918,
+        "stderr": 0.011177909079261129
+      },
+      "en:arc_easy:acc": {
+        "value": 0.5189393939393939,
+        "stderr": 0.010252420496894399
+      },
+      "en:arc_easy:acc_norm": {
+        "value": 0.4797979797979798,
+        "stderr": 0.010251405621305271
+      },
+      "en:arc_challenge:acc": {
+        "value": 0.23037542662116042,
+        "stderr": 0.012304928418747618
+      },
+      "en:arc_challenge:acc_norm": {
+        "value": 0.26535836177474403,
+        "stderr": 0.012902554762313832
+      },
+      "it:multiblimp_ita:acc": {
+        "value": 0.9356452150716905,
+        "stderr": 0.0044815702429998935
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc": {
+        "value": 0.56,
+        "stderr": 0.049888765156985884
+      },
+      "it:global_piqa_nonparallel_cloze_ita_latn:acc_norm": {
+        "value": 0.62,
+        "stderr": 0.04878317312145634
+      },
+      "it:xcopa_it:acc": {
+        "value": 0.55,
+        "stderr": 0.02227087748536047
+      },
+      "it:hellaswag_it:acc": {
+        "value": 0.28717502447514415,
+        "stderr": 0.004719106509974665
+      },
+      "it:hellaswag_it:acc_norm": {
+        "value": 0.31469596432067876,
+        "stderr": 0.004843755618329169
+      },
+      "it:arc_it:acc": {
+        "value": 0.18733960650128315,
+        "stderr": 0.011416892912779418
+      },
+      "it:arc_it:acc_norm": {
+        "value": 0.23182207014542344,
+        "stderr": 0.012347723083980263
+      },
+      "it:lambada_openai_mt_it:acc": {
+        "value": 0.17174461478750241,
+        "stderr": 0.005254552929649498
+      },
+      "it:lambada_openai_mt_it:perplexity": {
+        "value": 430.16635629145844,
+        "stderr": 26.213452733622162
+      },
+      "evalita:evalita-mp_mc:acc": {
+        "value": 0.2981040225467589,
+        "stderr": 0.004964194336735471
+      },
+      "evalita:evalita-mp_te:acc": {
+        "value": 0.48291666666666666,
+        "stderr": 0.010168514527277368
+      },
+      "evalita:evalita-mp_at:acc": {
+        "value": 0.175,
+        "stderr": 0.006942795172667795
+      },
+      "evalita:evalita-mp_faq:acc": {
+        "value": 0.26724854530340814,
+        "stderr": 0.009032372822656851
+      },
+      "evalita:evalita-mp_sa:f1": {
+        "value": 0.371309491968692,
+        "stderr": null
+      },
+      "evalita:evalita-mp_hs:f1": {
+        "value": 0.5797983188936986,
+        "stderr": 0.004985876327689959
+      },
+      "evalita:evalita-mp_wic:f1": {
+        "value": 0.44453415403743307,
+        "stderr": 0.0070726843715421175
+      }
+    }
+  },
+  "sources": {
+    "base": {
+      "italian_dev": {
+        "file": "runs/base_50b_eval/italian_dev_loss.json",
+        "checkpoint_sha256": "957249a427b31e4237063cdc70d789551da6971c3da106a27a8c623d043a7898",
+        "sequences": 512
+      },
+      "english_l2": {
+        "file": "runs/base_50b_eval/english_l2_loss.json",
+        "checkpoint_sha256": "957249a427b31e4237063cdc70d789551da6971c3da106a27a8c623d043a7898"
+      },
+      "english_benchmarks": {
+        "file": "runs/base_50b_eval/english_benchmarks.json",
+        "checkpoint_sha256": null,
+        "limit": null
+      },
+      "italian_benchmarks": {
+        "file": "runs/base_50b_eval/italian_benchmarks.json",
+        "checkpoint_sha256": "957249a427b31e4237063cdc70d789551da6971c3da106a27a8c623d043a7898",
+        "limit": null
+      },
+      "evalita_mc": {
+        "file": "runs/base_50b_eval/evalita_mc.json",
+        "checkpoint_sha256": "957249a427b31e4237063cdc70d789551da6971c3da106a27a8c623d043a7898",
+        "limit": null
+      }
+    },
+    "A": {
+      "italian_dev": {
+        "file": "runs/it_cpt_1b_A_it/eval/italian_dev_loss.json",
+        "checkpoint_sha256": "3e354c69b6a999e05bfb98c9c9bf851513b35f83c30cc5a1bc45f8965b8ab2fb",
+        "sequences": 512
+      },
+      "english_l2": {
+        "file": "runs/it_cpt_1b_A_it/eval/english_l2_loss.json",
+        "checkpoint_sha256": "3e354c69b6a999e05bfb98c9c9bf851513b35f83c30cc5a1bc45f8965b8ab2fb"
+      },
+      "english_benchmarks": {
+        "file": "runs/it_cpt_1b_A_it/eval/english_benchmarks.json",
+        "checkpoint_sha256": null,
+        "limit": null
+      },
+      "italian_benchmarks": {
+        "file": "runs/it_cpt_1b_A_it/eval/italian_benchmarks.json",
+        "checkpoint_sha256": "3e354c69b6a999e05bfb98c9c9bf851513b35f83c30cc5a1bc45f8965b8ab2fb",
+        "limit": null
+      },
+      "evalita_mc": {
+        "file": "runs/it_cpt_1b_A_it/eval/evalita_mc.json",
+        "checkpoint_sha256": "3e354c69b6a999e05bfb98c9c9bf851513b35f83c30cc5a1bc45f8965b8ab2fb",
+        "limit": null
+      }
+    },
+    "B": {
+      "italian_dev": {
+        "file": "runs/it_cpt_1b_B_replay20/eval/italian_dev_loss.json",
+        "checkpoint_sha256": "3e3bb3dada6e1da3b9b1b514e05f73339b33d6635a0d731938a88c202785b9b2",
+        "sequences": 512
+      },
+      "english_l2": {
+        "file": "runs/it_cpt_1b_B_replay20/eval/english_l2_loss.json",
+        "checkpoint_sha256": "3e3bb3dada6e1da3b9b1b514e05f73339b33d6635a0d731938a88c202785b9b2"
+      },
+      "english_benchmarks": {
+        "file": "runs/it_cpt_1b_B_replay20/eval/english_benchmarks.json",
+        "checkpoint_sha256": null,
+        "limit": null
+      },
+      "italian_benchmarks": {
+        "file": "runs/it_cpt_1b_B_replay20/eval/italian_benchmarks.json",
+        "checkpoint_sha256": "3e3bb3dada6e1da3b9b1b514e05f73339b33d6635a0d731938a88c202785b9b2",
+        "limit": null
+      },
+      "evalita_mc": {
+        "file": "runs/it_cpt_1b_B_replay20/eval/evalita_mc.json",
+        "checkpoint_sha256": "3e3bb3dada6e1da3b9b1b514e05f73339b33d6635a0d731938a88c202785b9b2",
+        "limit": null
+      }
+    },
+    "C": {
+      "italian_dev": {
+        "file": "runs/it_cpt_1b_C_replay20_lr0p25x/eval/italian_dev_loss.json",
+        "checkpoint_sha256": "dd843c55da8c4f87ddb34f9be8bb2e853ea32996f65443430a65775a20d60973",
+        "sequences": 512
+      },
+      "english_l2": {
+        "file": "runs/it_cpt_1b_C_replay20_lr0p25x/eval/english_l2_loss.json",
+        "checkpoint_sha256": "dd843c55da8c4f87ddb34f9be8bb2e853ea32996f65443430a65775a20d60973"
+      },
+      "english_benchmarks": {
+        "file": "runs/it_cpt_1b_C_replay20_lr0p25x/eval/english_benchmarks.json",
+        "checkpoint_sha256": null,
+        "limit": null
+      },
+      "italian_benchmarks": {
+        "file": "runs/it_cpt_1b_C_replay20_lr0p25x/eval/italian_benchmarks.json",
+        "checkpoint_sha256": "dd843c55da8c4f87ddb34f9be8bb2e853ea32996f65443430a65775a20d60973",
+        "limit": null
+      },
+      "evalita_mc": {
+        "file": "runs/it_cpt_1b_C_replay20_lr0p25x/eval/evalita_mc.json",
+        "checkpoint_sha256": "dd843c55da8c4f87ddb34f9be8bb2e853ea32996f65443430a65775a20d60973",
+        "limit": null
+      }
+    }
+  }
+}
